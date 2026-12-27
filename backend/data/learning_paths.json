@@ -1,0 +1,326 @@
+[
+  {
+    "id": "ch-01",
+    "title": "Chương 1: Nhập môn Python",
+    "progress": 0,
+    "order": 1,
+    "sub_goals": [
+      {
+        "id": "sg-001",
+        "title": "Đảo ngược chuỗi",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Hiểu chuỗi bất biến, truy cập ký tự và duyệt văn bản mà không làm mất dữ liệu.",
+        "lesson_id": "lesson-py-002",
+        "exercise_id": "ex-py-004"
+      },
+      {
+        "id": "sg-002",
+        "title": "Tổng hai số nguyên",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Đọc dữ liệu, chuyển kiểu và in đúng định dạng để chương trình có thể được kiểm thử tự động.",
+        "lesson_id": "lesson-py-001",
+        "exercise_id": "ex-py-013"
+      },
+      {
+        "id": "sg-003",
+        "title": "Phân loại chẵn lẻ",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Đọc dữ liệu, chuyển kiểu và in đúng định dạng để chương trình có thể được kiểm thử tự động.",
+        "lesson_id": "lesson-py-001",
+        "exercise_id": "ex-py-014"
+      },
+      {
+        "id": "sg-004",
+        "title": "Đếm nguyên âm tiếng Anh",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Hiểu chuỗi bất biến, truy cập ký tự và duyệt văn bản mà không làm mất dữ liệu.",
+        "lesson_id": "lesson-py-002",
+        "exercise_id": "ex-py-016"
+      }
+    ],
+    "lesson_ids": [
+      "lesson-py-001",
+      "lesson-py-002"
+    ],
+    "exercise_ids": [
+      "ex-py-004",
+      "ex-py-013",
+      "ex-py-014",
+      "ex-py-016"
+    ]
+  },
+  {
+    "id": "ch-02",
+    "title": "Chương 2: Nhập xuất và điều khiển",
+    "progress": 0,
+    "order": 2,
+    "sub_goals": [
+      {
+        "id": "sg-005",
+        "title": "In dãy số từ 1 đến N",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Dùng if, for và range để chọn nhánh và xử lý một dãy giá trị hữu hạn.",
+        "lesson_id": "lesson-py-003",
+        "exercise_id": "ex-py-001"
+      },
+      {
+        "id": "sg-006",
+        "title": "Tính giai thừa",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Kiểm soát tiến triển của vòng lặp và kiểm tra những dữ liệu dễ bị bỏ sót.",
+        "lesson_id": "lesson-py-004",
+        "exercise_id": "ex-py-002"
+      },
+      {
+        "id": "sg-007",
+        "title": "Kiểm tra số nguyên tố",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Kiểm soát tiến triển của vòng lặp và kiểm tra những dữ liệu dễ bị bỏ sót.",
+        "lesson_id": "lesson-py-004",
+        "exercise_id": "ex-py-003"
+      },
+      {
+        "id": "sg-008",
+        "title": "Tổng từ 1 đến N",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Dùng if, for và range để chọn nhánh và xử lý một dãy giá trị hữu hạn.",
+        "lesson_id": "lesson-py-003",
+        "exercise_id": "ex-py-015"
+      }
+    ],
+    "lesson_ids": [
+      "lesson-py-003",
+      "lesson-py-004"
+    ],
+    "exercise_ids": [
+      "ex-py-001",
+      "ex-py-002",
+      "ex-py-003",
+      "ex-py-015"
+    ]
+  },
+  {
+    "id": "ch-03",
+    "title": "Chương 3: Hàm và module",
+    "progress": 0,
+    "order": 3,
+    "sub_goals": [
+      {
+        "id": "sg-009",
+        "title": "Sắp xếp danh sách tăng dần",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Nhận diện tiền điều kiện, độ phức tạp và cách kiểm tra một thuật toán.",
+        "lesson_id": "lesson-py-006",
+        "exercise_id": "ex-py-006"
+      },
+      {
+        "id": "sg-010",
+        "title": "Số Fibonacci thứ N",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Tách tính toán khỏi nhập xuất để kiểm tra từng phần và tái sử dụng hàm.",
+        "lesson_id": "lesson-py-005",
+        "exercise_id": "ex-py-008"
+      },
+      {
+        "id": "sg-011",
+        "title": "Tìm vị trí đầu tiên bằng tìm kiếm nhị phân",
+        "difficulty": "Khó",
+        "status": "available",
+        "description": "Nhận diện tiền điều kiện, độ phức tạp và cách kiểm tra một thuật toán.",
+        "lesson_id": "lesson-py-006",
+        "exercise_id": "ex-py-011"
+      },
+      {
+        "id": "sg-012",
+        "title": "Ước chung lớn nhất",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Tách tính toán khỏi nhập xuất để kiểm tra từng phần và tái sử dụng hàm.",
+        "lesson_id": "lesson-py-005",
+        "exercise_id": "ex-py-017"
+      }
+    ],
+    "lesson_ids": [
+      "lesson-py-005",
+      "lesson-py-006"
+    ],
+    "exercise_ids": [
+      "ex-py-006",
+      "ex-py-008",
+      "ex-py-011",
+      "ex-py-017"
+    ]
+  },
+  {
+    "id": "ch-04",
+    "title": "Chương 4: Cấu trúc dữ liệu",
+    "progress": 0,
+    "order": 4,
+    "sub_goals": [
+      {
+        "id": "sg-013",
+        "title": "Phần tử lớn nhất trong danh sách",
+        "difficulty": "Dễ",
+        "status": "available",
+        "description": "Lựa chọn cấu trúc có thứ tự và phân biệt việc sửa dữ liệu với tạo bản sao.",
+        "lesson_id": "lesson-py-007",
+        "exercise_id": "ex-py-005"
+      },
+      {
+        "id": "sg-014",
+        "title": "Đếm tần suất chữ cái",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Gom nhóm, đếm và xử lý hòa kết quả bằng khóa rõ ràng.",
+        "lesson_id": "lesson-py-008",
+        "exercise_id": "ex-py-007"
+      },
+      {
+        "id": "sg-015",
+        "title": "Loại trùng và giữ thứ tự",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Lựa chọn cấu trúc có thứ tự và phân biệt việc sửa dữ liệu với tạo bản sao.",
+        "lesson_id": "lesson-py-007",
+        "exercise_id": "ex-py-018"
+      },
+      {
+        "id": "sg-016",
+        "title": "Từ xuất hiện nhiều nhất",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Gom nhóm, đếm và xử lý hòa kết quả bằng khóa rõ ràng.",
+        "lesson_id": "lesson-py-008",
+        "exercise_id": "ex-py-019"
+      }
+    ],
+    "lesson_ids": [
+      "lesson-py-007",
+      "lesson-py-008"
+    ],
+    "exercise_ids": [
+      "ex-py-005",
+      "ex-py-007",
+      "ex-py-018",
+      "ex-py-019"
+    ]
+  },
+  {
+    "id": "ch-05",
+    "title": "Chương 5: Dữ liệu văn bản và ngoại lệ",
+    "progress": 0,
+    "order": 5,
+    "sub_goals": [
+      {
+        "id": "sg-017",
+        "title": "Thống kê văn bản nhiều dòng",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Đọc nhiều dòng chính xác và xử lý các lỗi chuyển kiểu có chủ đích.",
+        "lesson_id": "lesson-py-009",
+        "exercise_id": "ex-py-009"
+      },
+      {
+        "id": "sg-018",
+        "title": "Phép chia an toàn",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Đọc nhiều dòng chính xác và xử lý các lỗi chuyển kiểu có chủ đích.",
+        "lesson_id": "lesson-py-009",
+        "exercise_id": "ex-py-010"
+      },
+      {
+        "id": "sg-019",
+        "title": "Tổng điểm từ JSON",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Dùng parser chuẩn để chuyển văn bản thành bản ghi, tránh tự tách sai định dạng.",
+        "lesson_id": "lesson-py-010",
+        "exercise_id": "ex-py-020"
+      },
+      {
+        "id": "sg-020",
+        "title": "Báo cáo bán hàng CSV",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Dùng parser chuẩn để chuyển văn bản thành bản ghi, tránh tự tách sai định dạng.",
+        "lesson_id": "lesson-py-010",
+        "exercise_id": "ex-py-021"
+      }
+    ],
+    "lesson_ids": [
+      "lesson-py-009",
+      "lesson-py-010"
+    ],
+    "exercise_ids": [
+      "ex-py-009",
+      "ex-py-010",
+      "ex-py-020",
+      "ex-py-021"
+    ]
+  },
+  {
+    "id": "ch-06",
+    "title": "Chương 6: Lập trình hướng đối tượng",
+    "progress": 0,
+    "order": 6,
+    "sub_goals": [
+      {
+        "id": "sg-021",
+        "title": "Bảng điểm sinh viên",
+        "difficulty": "Khó",
+        "status": "available",
+        "description": "Gom trạng thái và hành vi liên quan vào một đối tượng có trách nhiệm rõ ràng.",
+        "lesson_id": "lesson-py-011",
+        "exercise_id": "ex-py-012"
+      },
+      {
+        "id": "sg-022",
+        "title": "Đối tượng hình chữ nhật",
+        "difficulty": "Trung bình",
+        "status": "available",
+        "description": "Gom trạng thái và hành vi liên quan vào một đối tượng có trách nhiệm rõ ràng.",
+        "lesson_id": "lesson-py-011",
+        "exercise_id": "ex-py-022"
+      },
+      {
+        "id": "sg-023",
+        "title": "Quản lý kho hàng theo lệnh",
+        "difficulty": "Khó",
+        "status": "available",
+        "description": "Thiết kế các thao tác bảo toàn điều kiện đúng của hệ thống qua nhiều lệnh.",
+        "lesson_id": "lesson-py-012",
+        "exercise_id": "ex-py-023"
+      },
+      {
+        "id": "sg-024",
+        "title": "Mô phỏng tài khoản tích lũy",
+        "difficulty": "Khó",
+        "status": "available",
+        "description": "Thiết kế các thao tác bảo toàn điều kiện đúng của hệ thống qua nhiều lệnh.",
+        "lesson_id": "lesson-py-012",
+        "exercise_id": "ex-py-024"
+      }
+    ],
+    "lesson_ids": [
+      "lesson-py-011",
+      "lesson-py-012"
+    ],
+    "exercise_ids": [
+      "ex-py-012",
+      "ex-py-022",
+      "ex-py-023",
+      "ex-py-024"
+    ]
+  }
+]

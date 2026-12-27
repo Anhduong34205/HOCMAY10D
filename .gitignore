@@ -1,0 +1,23 @@
+# bí mật / khóa API
+.env
+**/.env
+backend/api.txt
+api.txt
+# môi trường & build
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+dist/
+# dữ liệu chạy máy
+backend/storage/
+backend/data/*.backup*
+data/test_screenshots*/
+*.log
+*.bak
+frontend/src/pages/Lab.tsx.bak
+# tài liệu nặng (báo cáo, slide, bản scan)
+*.docx
+*.pptx
+*.pdf
+*.zip

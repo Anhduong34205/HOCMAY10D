@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "quiz-py-001",
+    "lesson_id": "lesson-py-001",
+    "title": "Tự kiểm tra: Biến, số và dữ liệu vào ra",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-001-1",
+        "prompt": "Lệnh nào sau đây in ra đúng dòng chữ: Xin chào, VivaCode!",
+        "question": "Lệnh nào sau đây in ra đúng dòng chữ: Xin chào, VivaCode!",
+        "options": [
+          "print(Xin chào, VivaCode!)",
+          "Print(\"Xin chào, VivaCode!\")",
+          "echo \"Xin chào, VivaCode!\"",
+          "print(\"Xin chào, VivaCode!\")"
+        ],
+        "correct_index": 3,
+        "explanation": "Văn bản phải nằm trong dấu nháy và tên hàm viết thường là print; thiếu nháy hoặc viết Print đều gây lỗi."
+      },
+      {
+        "id": "q-py-001-2",
+        "prompt": "Dự đoán kết quả của đoạn mã:\nprint(\"Một\", \"hai\", 3)",
+        "question": "Dự đoán kết quả của đoạn mã:\nprint(\"Một\", \"hai\", 3)",
+        "options": [
+          "Mộthai3",
+          "Một, hai, 3",
+          "Một hai 3",
+          "Lỗi vì trộn chuỗi và số"
+        ],
+        "correct_index": 2,
+        "explanation": "print() tự chèn một dấu cách giữa các đối số và in được cả chuỗi lẫn số, không chèn dấu phẩy."
+      },
+      {
+        "id": "q-py-001-3",
+        "prompt": "Tên biến nào sau đây hợp lệ trong Python?",
+        "question": "Tên biến nào sau đây hợp lệ trong Python?",
+        "options": [
+          "2tuoi",
+          "diem_tb",
+          "ho ten",
+          "so-luong"
+        ],
+        "correct_index": 1,
+        "explanation": "Tên biến gồm chữ, số, dấu gạch dưới và không bắt đầu bằng số; dấu cách và dấu gạch ngang không được phép."
+      },
+      {
+        "id": "q-py-001-4",
+        "prompt": "Dự đoán kết quả:\nprint(type(3.0).__name__, type(\"3\").__name__)",
+        "question": "Dự đoán kết quả:\nprint(type(3.0).__name__, type(\"3\").__name__)",
+        "options": [
+          "int str",
+          "float str",
+          "float int",
+          "int int"
+        ],
+        "correct_index": 1,
+        "explanation": "3.0 có dấu chấm thập phân nên là float; \"3\" nằm trong nháy nên là str dù trông giống số."
+      },
+      {
+        "id": "q-py-001-5",
+        "prompt": "Dự đoán kết quả:\nprint(7 / 2, 7 // 2, 7 % 2)",
+        "question": "Dự đoán kết quả:\nprint(7 / 2, 7 // 2, 7 % 2)",
+        "options": [
+          "3 3 1",
+          "3.5 3.5 1",
+          "3.5 3 3",
+          "3.5 3 1"
+        ],
+        "correct_index": 3,
+        "explanation": "/ là chia thực luôn cho float (3.5), // là chia lấy phần nguyên (3), % là phần dư (1)."
+      },
+      {
+        "id": "q-py-001-6",
+        "prompt": "Dự đoán kết quả:\nprint(2 ** 3, 10 // 3 * 3)",
+        "question": "Dự đoán kết quả:\nprint(2 ** 3, 10 // 3 * 3)",
+        "options": [
+          "8 9",
+          "6 9",
+          "8 10",
+          "6 10"
+        ],
+        "correct_index": 0,
+        "explanation": "** là lũy thừa nên 2 ** 3 = 8 (không phải 2*3); 10 // 3 = 3 rồi nhân 3 được 9."
+      },
+      {
+        "id": "q-py-001-7",
+        "prompt": "Người dùng nhập 5. Đoạn mã sau có lỗi gì?\nn = input()\nprint(n + 1)",
+        "question": "Người dùng nhập 5. Đoạn mã sau có lỗi gì?\nn = input()\nprint(n + 1)",
+        "options": [
+          "Lỗi TypeError vì n là chuỗi, cần int(input())",
+          "Không lỗi, in ra 6",
+          "In ra 51",
+          "Lỗi vì input() phải có đối số"
+        ],
+        "correct_index": 0,
+        "explanation": "input() luôn trả về str, cộng str với int gây TypeError; cần chuyển bằng int(input()) trước khi tính."
+      },
+      {
+        "id": "q-py-001-8",
+        "prompt": "Biết a = 3 và b = 1.5, lệnh nào in ra đúng: Tổng: 4.5",
+        "question": "Biết a = 3 và b = 1.5, lệnh nào in ra đúng: Tổng: 4.5",
+        "options": [
+          "print(\"Tổng: {a + b}\")",
+          "print(f\"Tổng: \" + a + b)",
+          "print(f\"Tổng: {a + b}\")",
+          "print(\"Tổng:\" a + b)"
+        ],
+        "correct_index": 2,
+        "explanation": "Chỉ f-string (có chữ f trước nháy) mới thay {a + b} bằng giá trị; thiếu f thì in nguyên văn dấu ngoặc nhọn."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-002",
+    "lesson_id": "lesson-py-002",
+    "title": "Tự kiểm tra: Chuỗi, chỉ số và phép cắt",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-002-1",
+        "prompt": "Dự đoán kết quả:\nprint(\"ha\" * 3 + \"!\")",
+        "question": "Dự đoán kết quả:\nprint(\"ha\" * 3 + \"!\")",
+        "options": [
+          "ha3!",
+          "hahaha!",
+          "ha ha ha!",
+          "Lỗi vì không nhân chuỗi với số"
+        ],
+        "correct_index": 1,
+        "explanation": "Toán tử * lặp chuỗi, + nối chuỗi, nên được hahaha! liền nhau không có dấu cách."
+      },
+      {
+        "id": "q-py-002-2",
+        "prompt": "Dự đoán kết quả:\ns = \"Python\"\nprint(len(s), s[0], s[-1])",
+        "question": "Dự đoán kết quả:\ns = \"Python\"\nprint(len(s), s[0], s[-1])",
+        "options": [
+          "6 y n",
+          "5 P n",
+          "6 P o",
+          "6 P n"
+        ],
+        "correct_index": 3,
+        "explanation": "Chuỗi có 6 ký tự, chỉ số bắt đầu từ 0 nên s[0] là 'P', còn s[-1] là ký tự cuối 'n'."
+      },
+      {
+        "id": "q-py-002-3",
+        "prompt": "Đoạn mã sau lỗi ở đâu?\ns = \"abc\"\nprint(s[3])",
+        "question": "Đoạn mã sau lỗi ở đâu?\ns = \"abc\"\nprint(s[3])",
+        "options": [
+          "IndexError vì chỉ số hợp lệ chỉ từ 0 đến 2",
+          "Không lỗi, in ra c",
+          "In ra chuỗi rỗng",
+          "Lỗi cú pháp ở dòng 1"
+        ],
+        "correct_index": 0,
+        "explanation": "Chuỗi dài 3 có chỉ số 0, 1, 2; s[3] vượt quá nên gây IndexError (ký tự cuối là s[2] hoặc s[-1])."
+      },
+      {
+        "id": "q-py-002-4",
+        "prompt": "Dự đoán kết quả:\ns = \"VivaCode\"\nprint(s[1:4])",
+        "question": "Dự đoán kết quả:\ns = \"VivaCode\"\nprint(s[1:4])",
+        "options": [
+          "Viv",
+          "iva",
+          "ivaC",
+          "ivaCo"
+        ],
+        "correct_index": 1,
+        "explanation": "Phép cắt lấy từ chỉ số start đến trước stop, tức các chỉ số 1, 2, 3, không lấy ký tự ở vị trí 4."
+      },
+      {
+        "id": "q-py-002-5",
+        "prompt": "Dự đoán kết quả:\ns = \"abcdef\"\nprint(s[::2], s[::-1])",
+        "question": "Dự đoán kết quả:\ns = \"abcdef\"\nprint(s[::2], s[::-1])",
+        "options": [
+          "bdf fedcba",
+          "ace abcdef",
+          "ace fedcba",
+          "abc fed"
+        ],
+        "correct_index": 2,
+        "explanation": "Bước 2 lấy cách một ký tự từ đầu (a, c, e); bước -1 duyệt ngược nên đảo cả chuỗi."
+      },
+      {
+        "id": "q-py-002-6",
+        "prompt": "Dự đoán kết quả:\nprint(\"  Xin Chao  \".strip().upper())",
+        "question": "Dự đoán kết quả:\nprint(\"  Xin Chao  \".strip().upper())",
+        "options": [
+          "  XIN CHAO  ",
+          "Xin Chao",
+          "XIN CHAO",
+          "xin chao"
+        ],
+        "correct_index": 2,
+        "explanation": "strip() bỏ khoảng trắng ở hai đầu, sau đó upper() đổi thành chữ in hoa."
+      },
+      {
+        "id": "q-py-002-7",
+        "prompt": "Dự đoán kết quả:\nds = \"a,b,c\".split(\",\")\nprint(\"-\".join(ds))",
+        "question": "Dự đoán kết quả:\nds = \"a,b,c\".split(\",\")\nprint(\"-\".join(ds))",
+        "options": [
+          "a,b,c",
+          "['a', 'b', 'c']",
+          "-a-b-c-",
+          "a-b-c"
+        ],
+        "correct_index": 3,
+        "explanation": "split(\",\") tách thành danh sách ['a', 'b', 'c'], rồi \"-\".join ghép lại với dấu - chỉ ở giữa các phần tử."
+      },
+      {
+        "id": "q-py-002-8",
+        "prompt": "Đoạn mã nào đếm đúng số chữ 'a' trong chuỗi s và in ra?",
+        "question": "Đoạn mã nào đếm đúng số chữ 'a' trong chuỗi s và in ra?",
+        "options": [
+          "dem = 0\nfor ch in s:\n    if ch == 'a':\n        dem += 1\nprint(dem)",
+          "dem = 0\nfor ch in s:\n    if ch = 'a':\n        dem += 1\nprint(dem)",
+          "for ch in s:\n    dem = 0\n    if ch == 'a':\n        dem += 1\nprint(dem)",
+          "print(s.find('a'))"
+        ],
+        "correct_index": 0,
+        "explanation": "Biến đếm phải khởi tạo trước vòng lặp và so sánh bằng ==; đặt dem = 0 trong vòng lặp sẽ bị xóa mỗi lượt, còn find() trả về vị trí chứ không phải số lần."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-003",
+    "lesson_id": "lesson-py-003",
+    "title": "Tự kiểm tra: Điều kiện và phạm vi lặp",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-003-1",
+        "prompt": "Dự đoán kết quả:\nx = 7\nprint(x == 7, 1 < x <= 10, \"abc\" == \"ABC\")",
+        "question": "Dự đoán kết quả:\nx = 7\nprint(x == 7, 1 < x <= 10, \"abc\" == \"ABC\")",
+        "options": [
+          "True True False",
+          "True True True",
+          "True False False",
+          "Lỗi vì 1 < x <= 10"
+        ],
+        "correct_index": 0,
+        "explanation": "Python cho phép so sánh nối chuỗi nên 1 < x <= 10 là True; so sánh chuỗi phân biệt hoa thường nên \"abc\" == \"ABC\" là False."
+      },
+      {
+        "id": "q-py-003-2",
+        "prompt": "Dự đoán kết quả:\ntuoi = 20\nco_ve = False\nprint(tuoi >= 18 and co_ve, tuoi >= 18 or co_ve)",
+        "question": "Dự đoán kết quả:\ntuoi = 20\nco_ve = False\nprint(tuoi >= 18 and co_ve, tuoi >= 18 or co_ve)",
+        "options": [
+          "True True",
+          "False True",
+          "False False",
+          "True False"
+        ],
+        "correct_index": 1,
+        "explanation": "and chỉ đúng khi cả hai đúng (co_ve sai nên False); or chỉ cần một điều kiện đúng nên True."
+      },
+      {
+        "id": "q-py-003-3",
+        "prompt": "Đoạn mã sau báo lỗi cú pháp. Nguyên nhân là gì?\nif diem >= 5\n    print(\"Đạt\")",
+        "question": "Đoạn mã sau báo lỗi cú pháp. Nguyên nhân là gì?\nif diem >= 5\n    print(\"Đạt\")",
+        "options": [
+          "Phải viết diem => 5",
+          "print không được thụt lề",
+          "Phải dùng == thay cho >=",
+          "Thiếu dấu hai chấm sau điều kiện"
+        ],
+        "correct_index": 3,
+        "explanation": "Sau điều kiện của if bắt buộc có dấu hai chấm; thụt lề của print là đúng."
+      },
+      {
+        "id": "q-py-003-4",
+        "prompt": "Dự đoán kết quả:\ndiem = 8\nif diem >= 5:\n    print(\"Đạt\")\nelif diem >= 8:\n    print(\"Giỏi\")\nelse:\n    print(\"Chưa đạt\")",
+        "question": "Dự đoán kết quả:\ndiem = 8\nif diem >= 5:\n    print(\"Đạt\")\nelif diem >= 8:\n    print(\"Giỏi\")\nelse:\n    print(\"Chưa đạt\")",
+        "options": [
+          "Giỏi",
+          "Đạt\nGiỏi",
+          "Đạt",
+          "Chưa đạt"
+        ],
+        "correct_index": 2,
+        "explanation": "Python dừng ở nhánh đầu tiên có điều kiện đúng; diem >= 5 đúng nên in Đạt và bỏ qua elif dù nó cũng đúng."
+      },
+      {
+        "id": "q-py-003-5",
+        "prompt": "range(1, 10, 3) sinh ra những giá trị nào?",
+        "question": "range(1, 10, 3) sinh ra những giá trị nào?",
+        "options": [
+          "1, 4, 7, 10",
+          "1, 4, 7",
+          "1, 3, 6, 9",
+          "3, 6, 9"
+        ],
+        "correct_index": 1,
+        "explanation": "Bắt đầu từ 1, mỗi lần cộng 3 và dừng trước 10, nên 10 không được tính."
+      },
+      {
+        "id": "q-py-003-6",
+        "prompt": "Dự đoán kết quả:\ntong = 0\nfor i in range(1, 5):\n    tong += i\nprint(tong)",
+        "question": "Dự đoán kết quả:\ntong = 0\nfor i in range(1, 5):\n    tong += i\nprint(tong)",
+        "options": [
+          "15",
+          "4",
+          "10",
+          "5"
+        ],
+        "correct_index": 2,
+        "explanation": "range(1, 5) cho 1, 2, 3, 4 (không gồm 5), tổng là 10; đáp án 15 là nhầm rằng 5 cũng được cộng."
+      },
+      {
+        "id": "q-py-003-7",
+        "prompt": "Dự đoán kết quả:\nfor i in range(3):\n    print(i, end=\" \")\nprint(\"|\", 1, 2, sep=\"-\")",
+        "question": "Dự đoán kết quả:\nfor i in range(3):\n    print(i, end=\" \")\nprint(\"|\", 1, 2, sep=\"-\")",
+        "options": [
+          "0 1 2 |-1-2",
+          "1 2 3 |-1-2",
+          "0\n1\n2\n|-1-2",
+          "0 1 2 | 1 2"
+        ],
+        "correct_index": 0,
+        "explanation": "range(3) cho 0, 1, 2; end=\" \" thay xuống dòng bằng dấu cách, còn sep=\"-\" đặt dấu - giữa các đối số."
+      },
+      {
+        "id": "q-py-003-8",
+        "prompt": "Muốn in các số từ 1 đến n (gồm cả n), đoạn mã nào đúng?",
+        "question": "Muốn in các số từ 1 đến n (gồm cả n), đoạn mã nào đúng?",
+        "options": [
+          "for i in range(n):\n    print(i)",
+          "for i in range(1, n):\n    print(i)",
+          "for i in range(0, n + 1):\n    print(i)",
+          "for i in range(1, n + 1):\n    print(i)"
+        ],
+        "correct_index": 3,
+        "explanation": "range dừng trước stop nên cần n + 1 để gồm n; range(1, n) thiếu n là lỗi lệch một đơn vị."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-004",
+    "lesson_id": "lesson-py-004",
+    "title": "Tự kiểm tra: While, điều kiện dừng và ca biên",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-004-1",
+        "prompt": "Dự đoán kết quả:\nx = 10\nwhile x < 5:\n    print(\"A\")\nprint(\"x =\", x)",
+        "question": "Dự đoán kết quả:\nx = 10\nwhile x < 5:\n    print(\"A\")\nprint(\"x =\", x)",
+        "options": [
+          "A\nx = 10",
+          "x = 10",
+          "Lặp vô hạn in A",
+          "Không in gì"
+        ],
+        "correct_index": 1,
+        "explanation": "Điều kiện được kiểm tra trước mỗi lượt; 10 < 5 sai ngay từ đầu nên thân vòng lặp không chạy lần nào."
+      },
+      {
+        "id": "q-py-004-2",
+        "prompt": "Dự đoán kết quả:\ndem = 1\nwhile dem <= 3:\n    print(dem, end=\" \")\n    dem += 1\nprint(dem)",
+        "question": "Dự đoán kết quả:\ndem = 1\nwhile dem <= 3:\n    print(dem, end=\" \")\n    dem += 1\nprint(dem)",
+        "options": [
+          "1 2 3 3",
+          "1 2 3",
+          "1 2 3 4",
+          "0 1 2 3"
+        ],
+        "correct_index": 2,
+        "explanation": "Vòng lặp in 1, 2, 3; khi dem tăng lên 4 thì điều kiện sai nên thoát, và lệnh cuối in 4."
+      },
+      {
+        "id": "q-py-004-3",
+        "prompt": "Vì sao đoạn mã sau chạy mãi không dừng?\ni = 1\nwhile i <= 5:\n    print(i)",
+        "question": "Vì sao đoạn mã sau chạy mãi không dừng?\ni = 1\nwhile i <= 5:\n    print(i)",
+        "options": [
+          "Thiếu dấu hai chấm",
+          "Thiếu lệnh cập nhật i (ví dụ i += 1) nên điều kiện luôn đúng",
+          "Điều kiện phải là i < 5",
+          "print không được đặt trong while"
+        ],
+        "correct_index": 1,
+        "explanation": "Một vòng while cần khởi tạo, điều kiện dừng và cập nhật; thiếu i += 1 thì i mãi bằng 1 và điều kiện luôn đúng."
+      },
+      {
+        "id": "q-py-004-4",
+        "prompt": "Dự đoán kết quả:\nn = 5\nt = 0\ni = 1\nwhile i <= n:\n    t += i\n    i += 1\nprint(t)",
+        "question": "Dự đoán kết quả:\nn = 5\nt = 0\ni = 1\nwhile i <= n:\n    t += i\n    i += 1\nprint(t)",
+        "options": [
+          "15",
+          "10",
+          "5",
+          "21"
+        ],
+        "correct_index": 0,
+        "explanation": "Biến tích lũy t cộng dồn 1 + 2 + 3 + 4 + 5 = 15; điều kiện i <= n đảm bảo cộng cả 5."
+      },
+      {
+        "id": "q-py-004-5",
+        "prompt": "Dự đoán kết quả:\ni = 0\nwhile i < 10:\n    i += 1\n    if i == 4:\n        break\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+        "question": "Dự đoán kết quả:\ni = 0\nwhile i < 10:\n    i += 1\n    if i == 4:\n        break\n    if i % 2 == 0:\n        continue\n    print(i, end=\" \")",
+        "options": [
+          "1 2 3 ",
+          "1 3 5 7 9 ",
+          "2 4 ",
+          "1 3 "
+        ],
+        "correct_index": 3,
+        "explanation": "continue bỏ qua phần còn lại của lượt khi i chẵn (2), còn break thoát hẳn vòng lặp khi i = 4, nên chỉ in 1 và 3."
+      },
+      {
+        "id": "q-py-004-6",
+        "prompt": "Lập bảng theo dõi cho đoạn mã sau. Giá trị cuối cùng của n và dem là gì?\nn = 1234\ndem = 0\nwhile n > 0:\n    n //= 10\n    dem += 1\nprint(n, dem)",
+        "question": "Lập bảng theo dõi cho đoạn mã sau. Giá trị cuối cùng của n và dem là gì?\nn = 1234\ndem = 0\nwhile n > 0:\n    n //= 10\n    dem += 1\nprint(n, dem)",
+        "options": [
+          "0 4",
+          "1 3",
+          "0 3",
+          "4 4"
+        ],
+        "correct_index": 0,
+        "explanation": "Mỗi lượt bỏ một chữ số cuối: 1234 → 123 → 12 → 1 → 0, tức 4 lượt; vòng dừng khi n = 0."
+      },
+      {
+        "id": "q-py-004-7",
+        "prompt": "Đoạn mã đếm chữ số ở câu trước cho kết quả dem là bao nhiêu khi n = 0 ngay từ đầu?",
+        "question": "Đoạn mã đếm chữ số ở câu trước cho kết quả dem là bao nhiêu khi n = 0 ngay từ đầu?",
+        "options": [
+          "1",
+          "Lặp vô hạn",
+          "0",
+          "Báo lỗi chia cho 0"
+        ],
+        "correct_index": 2,
+        "explanation": "Với n = 0 điều kiện n > 0 sai ngay nên vòng không chạy, dem = 0 dù số 0 có một chữ số; đây là ca biên cần xử lý riêng."
+      },
+      {
+        "id": "q-py-004-8",
+        "prompt": "Đoạn mã nào tính đúng giai thừa n! (với quy ước 0! = 1)?",
+        "question": "Đoạn mã nào tính đúng giai thừa n! (với quy ước 0! = 1)?",
+        "options": [
+          "gt = 0\ni = 1\nwhile i <= n:\n    gt *= i\n    i += 1",
+          "gt = 1\ni = 1\nwhile i < n:\n    gt *= i\n    i += 1",
+          "gt = 1\ni = 1\nwhile i <= n:\n    gt *= i",
+          "gt = 1\ni = 1\nwhile i <= n:\n    gt *= i\n    i += 1"
+        ],
+        "correct_index": 3,
+        "explanation": "Tích phải khởi tạo bằng 1 (khởi tạo 0 thì tích luôn bằng 0), điều kiện i <= n để nhân cả n, và phải có i += 1 để tránh lặp vô hạn."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-005",
+    "lesson_id": "lesson-py-005",
+    "title": "Tự kiểm tra: Hàm, return và module chuẩn",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-005-1",
+        "prompt": "Dự đoán kết quả:\ndef chao(ten):\n    print(\"Xin chào,\", ten)\n\nprint(\"Bắt đầu\")",
+        "question": "Dự đoán kết quả:\ndef chao(ten):\n    print(\"Xin chào,\", ten)\n\nprint(\"Bắt đầu\")",
+        "options": [
+          "Xin chào, ten\nBắt đầu",
+          "Báo lỗi vì thiếu đối số ten",
+          "Bắt đầu",
+          "Xin chào,\nBắt đầu"
+        ],
+        "correct_index": 2,
+        "explanation": "Định nghĩa hàm không chạy thân hàm; thân chỉ chạy khi hàm được gọi, mà ở đây chao chưa được gọi."
+      },
+      {
+        "id": "q-py-005-2",
+        "prompt": "Trong `def tong(a, b):` và lời gọi `tong(3, 4)`, phát biểu nào đúng?",
+        "question": "Trong `def tong(a, b):` và lời gọi `tong(3, 4)`, phát biểu nào đúng?",
+        "options": [
+          "a, b là đối số; 3, 4 là tham số",
+          "Cả a, b, 3, 4 đều là tham số",
+          "def tong(a, b) chạy thân hàm ngay",
+          "a, b là tham số; 3, 4 là đối số"
+        ],
+        "correct_index": 3,
+        "explanation": "Tham số là tên trong ngoặc ở dòng def, đối số là giá trị thật truyền vào khi gọi hàm."
+      },
+      {
+        "id": "q-py-005-3",
+        "prompt": "Dự đoán kết quả:\ndef f(x):\n    return x * 2\n    print(\"sau return\")\n\nprint(f(3) + 1)",
+        "question": "Dự đoán kết quả:\ndef f(x):\n    return x * 2\n    print(\"sau return\")\n\nprint(f(3) + 1)",
+        "options": [
+          "sau return\n7",
+          "7",
+          "6",
+          "8"
+        ],
+        "correct_index": 1,
+        "explanation": "Gặp return thì hàm dừng ngay nên lệnh print phía sau không chạy; f(3) = 6, cộng 1 được 7."
+      },
+      {
+        "id": "q-py-005-4",
+        "prompt": "Dự đoán kết quả:\ndef cong(a, b):\n    print(a + b)\n\nkq = cong(2, 3)\nprint(kq)",
+        "question": "Dự đoán kết quả:\ndef cong(a, b):\n    print(a + b)\n\nkq = cong(2, 3)\nprint(kq)",
+        "options": [
+          "5\nNone",
+          "5\n5",
+          "5",
+          "None"
+        ],
+        "correct_index": 0,
+        "explanation": "Hàm chỉ in 5 chứ không return, nên giá trị trả về mặc định là None; print khác return."
+      },
+      {
+        "id": "q-py-005-5",
+        "prompt": "Dự đoán kết quả:\ndef chao(ten, loi=\"Xin chào\"):\n    return loi + \", \" + ten\n\nprint(chao(\"An\"))\nprint(chao(loi=\"Hi\", ten=\"Bình\"))",
+        "question": "Dự đoán kết quả:\ndef chao(ten, loi=\"Xin chào\"):\n    return loi + \", \" + ten\n\nprint(chao(\"An\"))\nprint(chao(loi=\"Hi\", ten=\"Bình\"))",
+        "options": [
+          "Xin chào, An\nBình, Hi",
+          "Lỗi vì thiếu đối số loi",
+          "An, Xin chào\nHi, Bình",
+          "Xin chào, An\nHi, Bình"
+        ],
+        "correct_index": 3,
+        "explanation": "Không truyền loi thì dùng giá trị mặc định; đối số từ khóa gán theo tên nên thứ tự viết không quan trọng."
+      },
+      {
+        "id": "q-py-005-6",
+        "prompt": "Dự đoán kết quả:\nx = 10\ndef doi():\n    x = 5\n\ndoi()\nprint(x)",
+        "question": "Dự đoán kết quả:\nx = 10\ndef doi():\n    x = 5\n\ndoi()\nprint(x)",
+        "options": [
+          "5",
+          "None",
+          "10",
+          "Báo lỗi NameError"
+        ],
+        "correct_index": 2,
+        "explanation": "x = 5 trong hàm tạo một biến cục bộ mới, không ảnh hưởng biến toàn cục x, nên vẫn in 10."
+      },
+      {
+        "id": "q-py-005-7",
+        "prompt": "Hàm đệ quy sau bị lỗi gì?\ndef gt(n):\n    return n * gt(n - 1)",
+        "question": "Hàm đệ quy sau bị lỗi gì?\ndef gt(n):\n    return n * gt(n - 1)",
+        "options": [
+          "Không lỗi, gt(3) trả về 6",
+          "Thiếu trường hợp cơ sở (ví dụ if n <= 1: return 1) nên gọi mãi tới RecursionError",
+          "Hàm không được gọi chính nó",
+          "Phải dùng print thay cho return"
+        ],
+        "correct_index": 1,
+        "explanation": "Đệ quy cần trường hợp cơ sở để dừng; thiếu nó, hàm gọi chính mình liên tục cho đến khi Python báo RecursionError."
+      },
+      {
+        "id": "q-py-005-8",
+        "prompt": "Dự đoán kết quả:\nimport math\nprint(math.sqrt(16), math.floor(2.7))",
+        "question": "Dự đoán kết quả:\nimport math\nprint(math.sqrt(16), math.floor(2.7))",
+        "options": [
+          "4.0 2",
+          "4 2",
+          "4.0 3",
+          "16 2"
+        ],
+        "correct_index": 0,
+        "explanation": "math.sqrt luôn trả về float nên được 4.0; math.floor làm tròn xuống nên 2.7 thành 2 (không phải 3)."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-006",
+    "lesson_id": "lesson-py-006",
+    "title": "Tự kiểm tra: Thiết kế thuật toán và tìm kiếm",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-006-1",
+        "prompt": "Với bài \"tìm số lớn nhất trong một dãy số\", phần nào là đầu ra?",
+        "question": "Với bài \"tìm số lớn nhất trong một dãy số\", phần nào là đầu ra?",
+        "options": [
+          "Dãy số nhận vào",
+          "Số lớn nhất được in ra",
+          "Các bước so sánh từng phần tử",
+          "Biến lon_nhat"
+        ],
+        "correct_index": 1,
+        "explanation": "Đầu ra là kết quả cần in; dãy số là đầu vào, còn việc so sánh là phần xử lý."
+      },
+      {
+        "id": "q-py-006-2",
+        "prompt": "Dự đoán kết quả:\ndef tim_max(ds):\n    lon_nhat = ds[0]\n    for x in ds:\n        if x > lon_nhat:\n            lon_nhat = x\n    return lon_nhat\n\nprint(tim_max([-5, -2, -9]))",
+        "question": "Dự đoán kết quả:\ndef tim_max(ds):\n    lon_nhat = ds[0]\n    for x in ds:\n        if x > lon_nhat:\n            lon_nhat = x\n    return lon_nhat\n\nprint(tim_max([-5, -2, -9]))",
+        "options": [
+          "0",
+          "-9",
+          "-5",
+          "-2"
+        ],
+        "correct_index": 3,
+        "explanation": "Khởi tạo bằng phần tử đầu tiên nên hàm đúng cả với dãy toàn số âm; -2 là số lớn nhất."
+      },
+      {
+        "id": "q-py-006-3",
+        "prompt": "Đoạn mã sau có độ phức tạp gì theo n?\nfor i in range(n):\n    for j in range(n):\n        print(i, j)",
+        "question": "Đoạn mã sau có độ phức tạp gì theo n?\nfor i in range(n):\n    for j in range(n):\n        print(i, j)",
+        "options": [
+          "O(1)",
+          "O(log n)",
+          "O(n²)",
+          "O(n)"
+        ],
+        "correct_index": 2,
+        "explanation": "Hai vòng lặp lồng nhau, mỗi vòng n lượt, nên có n × n bước, tức O(n²)."
+      },
+      {
+        "id": "q-py-006-4",
+        "prompt": "Tìm kiếm nhị phân trên danh sách đã sắp xếp có khoảng 1.000.000 phần tử cần khoảng bao nhiêu bước?",
+        "question": "Tìm kiếm nhị phân trên danh sách đã sắp xếp có khoảng 1.000.000 phần tử cần khoảng bao nhiêu bước?",
+        "options": [
+          "20",
+          "1.000.000",
+          "500.000",
+          "1"
+        ],
+        "correct_index": 0,
+        "explanation": "Mỗi bước loại bỏ một nửa dữ liệu nên chỉ cần khoảng log2(1.000.000) ≈ 20 bước; 1.000.000 là số bước của tìm tuần tự."
+      },
+      {
+        "id": "q-py-006-5",
+        "prompt": "Dự đoán kết quả:\ndef tim(ds, x):\n    for i in range(len(ds)):\n        if ds[i] == x:\n            return i\n    return -1\n\nprint(tim([4, 7, 7, 1], 7), tim([4, 7], 9))",
+        "question": "Dự đoán kết quả:\ndef tim(ds, x):\n    for i in range(len(ds)):\n        if ds[i] == x:\n            return i\n    return -1\n\nprint(tim([4, 7, 7, 1], 7), tim([4, 7], 9))",
+        "options": [
+          "1 -1",
+          "2 -1",
+          "1 0",
+          "1 None"
+        ],
+        "correct_index": 0,
+        "explanation": "Tìm tuần tự trả về vị trí đầu tiên gặp (chỉ số 1) và trả -1 khi duyệt hết mà không thấy."
+      },
+      {
+        "id": "q-py-006-6",
+        "prompt": "Điều kiện bắt buộc để dùng tìm kiếm nhị phân với lo, hi, mid là gì?",
+        "question": "Điều kiện bắt buộc để dùng tìm kiếm nhị phân với lo, hi, mid là gì?",
+        "options": [
+          "Danh sách phải không có phần tử trùng",
+          "Danh sách phải có số phần tử chẵn",
+          "Danh sách phải đã được sắp xếp",
+          "Phần tử cần tìm phải có trong danh sách"
+        ],
+        "correct_index": 2,
+        "explanation": "Nhị phân dựa vào so sánh với ds[mid] để bỏ một nửa, điều này chỉ đúng khi danh sách đã sắp xếp; không cần phần tử có sẵn hay số phần tử chẵn."
+      },
+      {
+        "id": "q-py-006-7",
+        "prompt": "Dự đoán kết quả:\nds = [3, 1, 2]\nkq = ds.sort()\nprint(kq, sorted([\"bb\", \"a\", \"ccc\"], key=len, reverse=True))",
+        "question": "Dự đoán kết quả:\nds = [3, 1, 2]\nkq = ds.sort()\nprint(kq, sorted([\"bb\", \"a\", \"ccc\"], key=len, reverse=True))",
+        "options": [
+          "[1, 2, 3] ['ccc', 'bb', 'a']",
+          "None ['a', 'bb', 'ccc']",
+          "[1, 2, 3] ['a', 'bb', 'ccc']",
+          "None ['ccc', 'bb', 'a']"
+        ],
+        "correct_index": 3,
+        "explanation": "list.sort() sắp xếp tại chỗ và trả về None; sorted() trả về danh sách mới, ở đây sắp theo độ dài giảm dần."
+      },
+      {
+        "id": "q-py-006-8",
+        "prompt": "Dự đoán kết quả:\nimport bisect\nds = [1, 3, 5, 7]\ni = bisect.bisect_left(ds, 5)\nprint(i, i < len(ds) and ds[i] == 5)",
+        "question": "Dự đoán kết quả:\nimport bisect\nds = [1, 3, 5, 7]\ni = bisect.bisect_left(ds, 5)\nprint(i, i < len(ds) and ds[i] == 5)",
+        "options": [
+          "3 True",
+          "2 True",
+          "2 False",
+          "5 True"
+        ],
+        "correct_index": 1,
+        "explanation": "bisect_left trả về vị trí chèn bên trái, tức chỉ số 2 của phần tử 5; kiểm tra ds[i] == 5 xác nhận đã tìm thấy. Nó trả về chỉ số chứ không phải giá trị."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-007",
+    "lesson_id": "lesson-py-007",
+    "title": "Tự kiểm tra: List, tuple và quản lý thứ tự",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-007-1",
+        "prompt": "Dự đoán kết quả:\n`so = [10, 20, 30, 40, 50, 60]`\n`print(so[1:4])`",
+        "question": "Dự đoán kết quả:\n`so = [10, 20, 30, 40, 50, 60]`\n`print(so[1:4])`",
+        "options": [
+          "[10, 20, 30, 40]",
+          "[20, 30, 40]",
+          "[20, 30, 40, 50]",
+          "[10, 20, 30]"
+        ],
+        "correct_index": 1,
+        "explanation": "Cắt lát a[1:4] lấy chỉ số 1, 2, 3 và dừng trước chỉ số 4. Đáp án [20, 30, 40, 50] sai vì nhầm rằng phần tử ở chỉ số kết thúc cũng được lấy."
+      },
+      {
+        "id": "q-py-007-2",
+        "prompt": "Với `mau = [\"đỏ\", \"cam\", \"vàng\", \"lục\", \"lam\"]`, biểu thức nào cho ra \"lam\"?",
+        "question": "Với `mau = [\"đỏ\", \"cam\", \"vàng\", \"lục\", \"lam\"]`, biểu thức nào cho ra \"lam\"?",
+        "options": [
+          "mau[5]",
+          "mau[0]",
+          "mau[-0]",
+          "mau[-1]"
+        ],
+        "correct_index": 3,
+        "explanation": "Chỉ số âm đếm từ cuối, -1 là phần tử cuối cùng. mau[5] gây IndexError vì list 5 phần tử chỉ có chỉ số 0..4."
+      },
+      {
+        "id": "q-py-007-3",
+        "prompt": "Dự đoán kết quả:\n`a = [1, 2]`\n`a.append([3, 4])`\n`print(len(a))`",
+        "question": "Dự đoán kết quả:\n`a = [1, 2]`\n`a.append([3, 4])`\n`print(len(a))`",
+        "options": [
+          "3",
+          "4",
+          "2",
+          "Lỗi TypeError"
+        ],
+        "correct_index": 0,
+        "explanation": "append thêm cả list [3, 4] thành MỘT phần tử, nên a = [1, 2, [3, 4]] có 3 phần tử. Muốn được 4 phần tử phải dùng extend."
+      },
+      {
+        "id": "q-py-007-4",
+        "prompt": "Dự đoán kết quả:\n`a = [5, 6, 7]`\n`x = a.pop()`\n`print(x, a)`",
+        "question": "Dự đoán kết quả:\n`a = [5, 6, 7]`\n`x = a.pop()`\n`print(x, a)`",
+        "options": [
+          "5 [6, 7]",
+          "None [5, 6]",
+          "7 [5, 6]",
+          "7 [5, 6, 7]"
+        ],
+        "correct_index": 2,
+        "explanation": "pop() không có đối số sẽ xóa và trả về phần tử cuối (7). Nó không trả về None và list thực sự bị thay đổi."
+      },
+      {
+        "id": "q-py-007-5",
+        "prompt": "Đoạn code sau định đọc một dòng các số (vd: `3 5 8`) rồi in tổng, nhưng bị lỗi. Lỗi nằm ở đâu?\n`nums = input().split()`\n`print(sum(nums))`",
+        "question": "Đoạn code sau định đọc một dòng các số (vd: `3 5 8`) rồi in tổng, nhưng bị lỗi. Lỗi nằm ở đâu?\n`nums = input().split()`\n`print(sum(nums))`",
+        "options": [
+          "split() phải viết là split(\" \") mới tách được",
+          "Các phần tử là chuỗi, cần chuyển sang int, vd: list(map(int, input().split()))",
+          "sum() không dùng được với list",
+          "input() chỉ đọc được một số"
+        ],
+        "correct_index": 1,
+        "explanation": "input().split() trả về list chuỗi như ['3', '5', '8'], cộng chuỗi bằng sum gây TypeError. split() không đối số đã tách theo khoảng trắng nên không phải lỗi."
+      },
+      {
+        "id": "q-py-007-6",
+        "prompt": "Dự đoán kết quả:\n`so = [1, 2, 3, 4, 5]`\n`print([x * x for x in so if x % 2 == 1])`",
+        "question": "Dự đoán kết quả:\n`so = [1, 2, 3, 4, 5]`\n`print([x * x for x in so if x % 2 == 1])`",
+        "options": [
+          "[1, 4, 9, 16, 25]",
+          "[4, 16]",
+          "[1, 3, 5]",
+          "[1, 9, 25]"
+        ],
+        "correct_index": 3,
+        "explanation": "List comprehension chỉ giữ x lẻ (1, 3, 5) rồi bình phương chúng. [1, 3, 5] sai vì quên phần x * x."
+      },
+      {
+        "id": "q-py-007-7",
+        "prompt": "Dự đoán kết quả:\n`a = [1, 2]`\n`b = a`\n`b.append(3)`\n`print(a)`",
+        "question": "Dự đoán kết quả:\n`a = [1, 2]`\n`b = a`\n`b.append(3)`\n`print(a)`",
+        "options": [
+          "[1, 2]",
+          "[1, 2, 3]",
+          "[3]",
+          "Lỗi NameError"
+        ],
+        "correct_index": 1,
+        "explanation": "b = a không tạo bản sao; a và b là hai tên cùng trỏ một list (aliasing), nên sửa qua b thì a cũng thay đổi. Muốn bản sao độc lập phải dùng a.copy() hoặc a[:]."
+      },
+      {
+        "id": "q-py-007-8",
+        "prompt": "Chuyện gì xảy ra khi chạy:\n`t = (3, 4)`\n`t[0] = 5`",
+        "question": "Chuyện gì xảy ra khi chạy:\n`t = (3, 4)`\n`t[0] = 5`",
+        "options": [
+          "t trở thành (5, 4)",
+          "t trở thành (5, 3, 4)",
+          "Báo lỗi TypeError vì tuple không thể thay đổi",
+          "Không có gì xảy ra, t vẫn là (3, 4)"
+        ],
+        "correct_index": 2,
+        "explanation": "Tuple là bất biến (immutable): không gán lại phần tử được, Python báo TypeError. Đây là điểm khác cơ bản giữa tuple và list."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-008",
+    "lesson_id": "lesson-py-008",
+    "title": "Tự kiểm tra: Dictionary, set và bài toán tần suất",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-008-1",
+        "prompt": "Dự đoán kết quả:\n`diem = {\"Toán\": 8}`\n`diem[\"Toán\"] = 9`\n`print(diem)`",
+        "question": "Dự đoán kết quả:\n`diem = {\"Toán\": 8}`\n`diem[\"Toán\"] = 9`\n`print(diem)`",
+        "options": [
+          "{'Toán': 9}",
+          "{'Toán': 8, 'Toán': 9}",
+          "{'Toán': [8, 9]}",
+          "Lỗi KeyError"
+        ],
+        "correct_index": 0,
+        "explanation": "Khóa trong dict là duy nhất: gán lại khóa đã có sẽ ghi đè giá trị cũ, không tạo cặp thứ hai."
+      },
+      {
+        "id": "q-py-008-2",
+        "prompt": "Dự đoán kết quả:\n`gia = {\"cà phê\": 25}`\n`print(25 in gia, \"cà phê\" in gia)`",
+        "question": "Dự đoán kết quả:\n`gia = {\"cà phê\": 25}`\n`print(25 in gia, \"cà phê\" in gia)`",
+        "options": [
+          "True True",
+          "True False",
+          "False True",
+          "False False"
+        ],
+        "correct_index": 2,
+        "explanation": "Toán tử in với dict chỉ kiểm tra KHÓA, không kiểm tra giá trị, nên 25 in gia là False."
+      },
+      {
+        "id": "q-py-008-3",
+        "prompt": "Với `d = {\"a\": 1}`, biểu thức nào trả về 0 mà KHÔNG gây lỗi khi khóa \"z\" không tồn tại?",
+        "question": "Với `d = {\"a\": 1}`, biểu thức nào trả về 0 mà KHÔNG gây lỗi khi khóa \"z\" không tồn tại?",
+        "options": [
+          "d[\"z\"]",
+          "d.get(\"z\", 0)",
+          "d[\"z\", 0]",
+          "d.get(0, \"z\")"
+        ],
+        "correct_index": 1,
+        "explanation": "get(khoa, mac_dinh) trả về mac_dinh khi khóa không có. d[\"z\"] gây KeyError; d.get(0, \"z\") đảo ngược thứ tự đối số nên trả về \"z\"."
+      },
+      {
+        "id": "q-py-008-4",
+        "prompt": "Đoạn nào in ra từng cặp khóa và giá trị của dict `d`?",
+        "question": "Đoạn nào in ra từng cặp khóa và giá trị của dict `d`?",
+        "options": [
+          "for k, v in d:\n    print(k, v)",
+          "for k, v in d.values():\n    print(k, v)",
+          "for k, v in d.items():\n    print(k, v)",
+          "for k in d.keys(), v in d.values():\n    print(k, v)"
+        ],
+        "correct_index": 2,
+        "explanation": "items() trả về từng cặp (khóa, giá trị) để tách thành k, v. Duyệt trực tiếp `for k, v in d` chỉ lấy khóa nên sẽ lỗi khi tách."
+      },
+      {
+        "id": "q-py-008-5",
+        "prompt": "Đoạn đếm tần suất sau bị lỗi KeyError ở lần gặp đầu tiên của mỗi ký tự. Sửa dòng trong vòng lặp thế nào?\n`dem = {}`\n`for c in \"hello\":`\n`    dem[c] += 1`",
+        "question": "Đoạn đếm tần suất sau bị lỗi KeyError ở lần gặp đầu tiên của mỗi ký tự. Sửa dòng trong vòng lặp thế nào?\n`dem = {}`\n`for c in \"hello\":`\n`    dem[c] += 1`",
+        "options": [
+          "dem[c] = 1",
+          "dem.get(c) += 1",
+          "dem[c] = dem[c] + 1",
+          "dem[c] = dem.get(c, 0) + 1"
+        ],
+        "correct_index": 3,
+        "explanation": "Khóa chưa có thì get(c, 0) trả về 0 nên cộng 1 an toàn. dem[c] = 1 không lỗi nhưng luôn ghi đè thành 1, đếm sai."
+      },
+      {
+        "id": "q-py-008-6",
+        "prompt": "Dự đoán kết quả:\n`print(len(set([1, 2, 2, 3, 3, 3])))`",
+        "question": "Dự đoán kết quả:\n`print(len(set([1, 2, 2, 3, 3, 3])))`",
+        "options": [
+          "3",
+          "6",
+          "1",
+          "5"
+        ],
+        "correct_index": 0,
+        "explanation": "set tự loại phần tử trùng nên chỉ còn {1, 2, 3}, có 3 phần tử. 6 là số phần tử của list ban đầu."
+      },
+      {
+        "id": "q-py-008-7",
+        "prompt": "Dự đoán kết quả:\n`a = {1, 2, 3}`\n`b = {2, 3, 4}`\n`print(a & b, a - b)`",
+        "question": "Dự đoán kết quả:\n`a = {1, 2, 3}`\n`b = {2, 3, 4}`\n`print(a & b, a - b)`",
+        "options": [
+          "{1, 2, 3, 4} {1}",
+          "{2, 3} {1}",
+          "{2, 3} {4}",
+          "{1, 4} {1}"
+        ],
+        "correct_index": 1,
+        "explanation": "& là phép giao (phần tử có ở cả hai) cho {2, 3}; a - b là phần tử có trong a mà không có trong b, tức {1}. {1, 2, 3, 4} là phép hợp |."
+      },
+      {
+        "id": "q-py-008-8",
+        "prompt": "Dự đoán kết quả:\n`d = {\"b\": 2, \"a\": 2, \"c\": 3}`\n`print(sorted(d.items(), key=lambda kv: (-kv[1], kv[0])))`",
+        "question": "Dự đoán kết quả:\n`d = {\"b\": 2, \"a\": 2, \"c\": 3}`\n`print(sorted(d.items(), key=lambda kv: (-kv[1], kv[0])))`",
+        "options": [
+          "[('a', 2), ('b', 2), ('c', 3)]",
+          "[('c', 3), ('b', 2), ('a', 2)]",
+          "[('c', 3), ('a', 2), ('b', 2)]",
+          "[('b', 2), ('a', 2), ('c', 3)]"
+        ],
+        "correct_index": 2,
+        "explanation": "Khóa sắp xếp (-giá trị, khóa) cho giá trị giảm dần, khi bằng nhau thì khóa tăng dần nên 'a' đứng trước 'b'. Đáp án ('b' trước 'a') sai vì bỏ quên phần phá thế hòa."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-009",
+    "lesson_id": "lesson-py-009",
+    "title": "Tự kiểm tra: Văn bản, stdin và ngoại lệ",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-009-1",
+        "prompt": "Khi stdin đã hết dữ liệu mà chương trình vẫn gọi `input()`, điều gì xảy ra?",
+        "question": "Khi stdin đã hết dữ liệu mà chương trình vẫn gọi `input()`, điều gì xảy ra?",
+        "options": [
+          "input() trả về chuỗi rỗng \"\"",
+          "input() trả về None",
+          "Chương trình tự dừng không báo gì",
+          "Python báo lỗi EOFError"
+        ],
+        "correct_index": 3,
+        "explanation": "Hết dữ liệu (End Of File) thì input() phát sinh EOFError, vì vậy vòng đọc-tới-khi-hết phải bắt EOFError. Chuỗi rỗng chỉ xuất hiện khi gặp một dòng trống thật sự."
+      },
+      {
+        "id": "q-py-009-2",
+        "prompt": "Giả sử stdin có 2 dòng `táo` và `cam`. `sys.stdin.read().splitlines()` trả về gì?",
+        "question": "Giả sử stdin có 2 dòng `táo` và `cam`. `sys.stdin.read().splitlines()` trả về gì?",
+        "options": [
+          "['táo', 'cam']",
+          "['táo\\n', 'cam\\n']",
+          "'táo cam'",
+          "['táo cam']"
+        ],
+        "correct_index": 0,
+        "explanation": "read() đọc toàn bộ thành một chuỗi, splitlines() tách theo dòng và bỏ ký tự xuống dòng. Kết quả có '\\n' là của việc duyệt `for dong in sys.stdin`."
+      },
+      {
+        "id": "q-py-009-3",
+        "prompt": "Dự đoán kết quả:\n`s = \"  xin   chào  \"`\n`print(s.split(), len(s.strip()))`",
+        "question": "Dự đoán kết quả:\n`s = \"  xin   chào  \"`\n`print(s.split(), len(s.strip()))`",
+        "options": [
+          "['', 'xin', 'chào', ''] 9",
+          "['xin', 'chào'] 10",
+          "['xin', 'chào'] 14",
+          "['xin', '', 'chào'] 10"
+        ],
+        "correct_index": 1,
+        "explanation": "split() không đối số tách theo mọi khoảng trắng liên tiếp và bỏ khoảng trắng đầu/cuối. strip() chỉ bỏ khoảng trắng hai đầu nên còn 'xin   chào' dài 10 ký tự."
+      },
+      {
+        "id": "q-py-009-4",
+        "prompt": "`int(\"abc\")` gây ra ngoại lệ nào?",
+        "question": "`int(\"abc\")` gây ra ngoại lệ nào?",
+        "options": [
+          "TypeError",
+          "KeyError",
+          "ValueError",
+          "ZeroDivisionError"
+        ],
+        "correct_index": 2,
+        "explanation": "Kiểu dữ liệu (str) hợp lệ cho int() nhưng giá trị 'abc' không phải số nên là ValueError. TypeError dành cho trường hợp sai kiểu, ví dụ '1' + 2."
+      },
+      {
+        "id": "q-py-009-5",
+        "prompt": "Dự đoán kết quả (in trên một dòng nhờ end=\" \"):\ntry:\n    x = 10 / 0\nexcept ZeroDivisionError:\n    print(\"A\", end=\" \")\nelse:\n    print(\"B\", end=\" \")\nfinally:\n    print(\"C\")",
+        "question": "Dự đoán kết quả (in trên một dòng nhờ end=\" \"):\ntry:\n    x = 10 / 0\nexcept ZeroDivisionError:\n    print(\"A\", end=\" \")\nelse:\n    print(\"B\", end=\" \")\nfinally:\n    print(\"C\")",
+        "options": [
+          "A B C",
+          "B C",
+          "A C",
+          "A"
+        ],
+        "correct_index": 2,
+        "explanation": "Có ngoại lệ nên chạy except (A), else bị bỏ qua, còn finally luôn chạy (C). else chỉ chạy khi khối try không có lỗi."
+      },
+      {
+        "id": "q-py-009-6",
+        "prompt": "Dự đoán kết quả:\na = [1, 2]\ntry:\n    print(a[5])\nexcept ValueError:\n    print(\"lỗi giá trị\")",
+        "question": "Dự đoán kết quả:\na = [1, 2]\ntry:\n    print(a[5])\nexcept ValueError:\n    print(\"lỗi giá trị\")",
+        "options": [
+          "lỗi giá trị",
+          "None",
+          "In ra 2",
+          "Chương trình dừng với traceback IndexError"
+        ],
+        "correct_index": 3,
+        "explanation": "a[5] gây IndexError, nhưng except chỉ bắt ValueError nên ngoại lệ không được bắt và chương trình sập. Phải bắt đúng loại ngoại lệ."
+      },
+      {
+        "id": "q-py-009-7",
+        "prompt": "Cách nào đúng để tự báo lỗi khi tuổi nhập vào là số âm?",
+        "question": "Cách nào đúng để tự báo lỗi khi tuổi nhập vào là số âm?",
+        "options": [
+          "if tuoi < 0:\n    raise ValueError(\"Tuổi không được âm\")",
+          "if tuoi < 0:\n    return ValueError(\"Tuổi không được âm\")",
+          "if tuoi < 0:\n    except ValueError",
+          "if tuoi < 0:\n    print(ValueError)"
+        ],
+        "correct_index": 0,
+        "explanation": "raise phát sinh ngoại lệ để nơi gọi bắt bằng try/except. return ValueError(...) chỉ trả về một đối tượng lỗi chứ không làm chương trình báo lỗi."
+      },
+      {
+        "id": "q-py-009-8",
+        "prompt": "Dự đoán kết quả:\ntong = 0\nfor dong in [\"3\", \"x\", \"5\"]:\n    try:\n        tong += int(dong)\n    except ValueError:\n        continue\nprint(tong)",
+        "question": "Dự đoán kết quả:\ntong = 0\nfor dong in [\"3\", \"x\", \"5\"]:\n    try:\n        tong += int(dong)\n    except ValueError:\n        continue\nprint(tong)",
+        "options": [
+          "Lỗi ValueError",
+          "8",
+          "3",
+          "0"
+        ],
+        "correct_index": 1,
+        "explanation": "Dòng 'x' gây ValueError, được bắt và bỏ qua bằng continue, các dòng hợp lệ vẫn được cộng: 3 + 5 = 8. Vì đã bắt lỗi nên chương trình không dừng."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-010",
+    "lesson_id": "lesson-py-010",
+    "title": "Tự kiểm tra: Dữ liệu có cấu trúc: JSON và CSV",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-010-1",
+        "prompt": "Phát biểu nào đúng về JSON và CSV?",
+        "question": "Phát biểu nào đúng về JSON và CSV?",
+        "options": [
+          "JSON hợp với bảng phẳng, CSV hợp với dữ liệu lồng nhiều cấp",
+          "JSON có dạng cây lồng nhau, CSV là bảng phẳng gồm hàng và cột",
+          "Cả hai đều là kiểu dict có sẵn của Python",
+          "CSV bắt buộc phải có dấu ngoặc nhọn { }"
+        ],
+        "correct_index": 1,
+        "explanation": "JSON biểu diễn cấu trúc lồng (đối tượng trong đối tượng), còn CSV là bảng hàng-cột. Cả hai đều là định dạng văn bản, không phải kiểu dữ liệu của Python."
+      },
+      {
+        "id": "q-py-010-2",
+        "prompt": "Dự đoán kết quả:\n`import json`\n`d = json.loads('{\"ten\": \"An\", \"diem\": [7, 9]}')`\n`print(d[\"diem\"][1])`",
+        "question": "Dự đoán kết quả:\n`import json`\n`d = json.loads('{\"ten\": \"An\", \"diem\": [7, 9]}')`\n`print(d[\"diem\"][1])`",
+        "options": [
+          "7",
+          "[7, 9]",
+          "9",
+          "Lỗi vì d là chuỗi"
+        ],
+        "correct_index": 2,
+        "explanation": "json.loads chuyển chuỗi JSON thành dict Python, d['diem'] là list [7, 9] và chỉ số 1 là 9. Sau loads, d không còn là chuỗi."
+      },
+      {
+        "id": "q-py-010-3",
+        "prompt": "Dự đoán kết quả:\n`import json`\n`print(json.loads('[true, null]'))`",
+        "question": "Dự đoán kết quả:\n`import json`\n`print(json.loads('[true, null]'))`",
+        "options": [
+          "[true, null]",
+          "['true', 'null']",
+          "[1, 0]",
+          "[True, None]"
+        ],
+        "correct_index": 3,
+        "explanation": "Khi đọc JSON, true thành True và null thành None của Python. Chúng không được giữ dưới dạng chuỗi."
+      },
+      {
+        "id": "q-py-010-4",
+        "prompt": "Dự đoán kết quả:\n`import json`\n`s = json.dumps({\"ok\": True})`\n`print(type(s).__name__, s)`",
+        "question": "Dự đoán kết quả:\n`import json`\n`s = json.dumps({\"ok\": True})`\n`print(type(s).__name__, s)`",
+        "options": [
+          "str {\"ok\": true}",
+          "dict {'ok': True}",
+          "str {'ok': True}",
+          "dict {\"ok\": true}"
+        ],
+        "correct_index": 0,
+        "explanation": "json.dumps trả về một chuỗi (str) theo cú pháp JSON: nháy kép và true viết thường. Kết quả có nháy đơn và True là cách Python in dict, không phải JSON."
+      },
+      {
+        "id": "q-py-010-5",
+        "prompt": "Với `nguoi = {\"ten\": \"Lan\"}` (không có khóa \"email\"), cách nào in \"chưa có\" mà không gây lỗi?",
+        "question": "Với `nguoi = {\"ten\": \"Lan\"}` (không có khóa \"email\"), cách nào in \"chưa có\" mà không gây lỗi?",
+        "options": [
+          "print(nguoi[\"email\"])",
+          "print(nguoi.email)",
+          "print(nguoi.get(\"email\", \"chưa có\"))",
+          "print(nguoi[\"email\"] or \"chưa có\")"
+        ],
+        "correct_index": 2,
+        "explanation": "get với giá trị mặc định xử lý khóa bị thiếu an toàn. nguoi['email'] (kể cả khi kèm or) gây KeyError trước khi kịp xét or."
+      },
+      {
+        "id": "q-py-010-6",
+        "prompt": "Chạy `json.loads(\"{'a': 1}\")` thì sao?",
+        "question": "Chạy `json.loads(\"{'a': 1}\")` thì sao?",
+        "options": [
+          "Trả về {'a': 1}",
+          "Trả về chuỗi \"{'a': 1}\"",
+          "Báo KeyError",
+          "Báo json.JSONDecodeError vì JSON bắt buộc dùng nháy kép"
+        ],
+        "correct_index": 3,
+        "explanation": "Khóa trong JSON phải nằm trong dấu nháy kép, nên chuỗi dùng nháy đơn là JSON sai cú pháp và gây JSONDecodeError. Đây là lỗi hay gặp khi viết JSON giống cách viết dict Python."
+      },
+      {
+        "id": "q-py-010-7",
+        "prompt": "Đoạn sau đọc CSV có cột thứ hai là số phút, nhưng bị lỗi TypeError. Vì sao?\nimport csv\ntong = 0\nfor hang in csv.reader([\"Toán,30\", \"Văn,45\"]):\n    tong += hang[1]",
+        "question": "Đoạn sau đọc CSV có cột thứ hai là số phút, nhưng bị lỗi TypeError. Vì sao?\nimport csv\ntong = 0\nfor hang in csv.reader([\"Toán,30\", \"Văn,45\"]):\n    tong += hang[1]",
+        "options": [
+          "csv.reader trả về mọi ô dưới dạng chuỗi, cần int(hang[1])",
+          "Chỉ số phải là hang[2]",
+          "csv.reader cần dấu chấm phẩy thay dấu phẩy",
+          "Không được cộng trong vòng for"
+        ],
+        "correct_index": 0,
+        "explanation": "csv.reader không tự đổi kiểu: '30' là str nên 0 + '30' gây TypeError. Phải chuyển bằng int() hoặc float() trước khi cộng dồn."
+      },
+      {
+        "id": "q-py-010-8",
+        "prompt": "Dự đoán kết quả:\nimport csv\nfor hang in csv.DictReader([\"ten,diem\", \"An,8\"]):\n    print(hang[\"ten\"], f\"{int(hang['diem']) / 3:.2f}\")",
+        "question": "Dự đoán kết quả:\nimport csv\nfor hang in csv.DictReader([\"ten,diem\", \"An,8\"]):\n    print(hang[\"ten\"], f\"{int(hang['diem']) / 3:.2f}\")",
+        "options": [
+          "An 2.6666666666666665",
+          "An 2.67",
+          "An 2.66",
+          "ten 2.67"
+        ],
+        "correct_index": 1,
+        "explanation": "DictReader dùng dòng đầu làm tên cột nên hang['ten'] là 'An'; :.2f làm tròn tới 2 chữ số thập phân thành 2.67 (không cắt bỏ thành 2.66)."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-011",
+    "lesson_id": "lesson-py-011",
+    "title": "Tự kiểm tra: Class, đối tượng và phương thức",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-011-1",
+        "prompt": "Theo ví von trong bài, class và đối tượng (instance) khác nhau thế nào?",
+        "question": "Theo ví von trong bài, class và đối tượng (instance) khác nhau thế nào?",
+        "options": [
+          "Class là cái bánh, đối tượng là khuôn bánh",
+          "Class và đối tượng là hai tên gọi của cùng một thứ",
+          "Class là bản thiết kế/khuôn, đối tượng là ngôi nhà/cái bánh được tạo ra từ nó",
+          "Mỗi class chỉ tạo được đúng một đối tượng"
+        ],
+        "correct_index": 2,
+        "explanation": "Class là khuôn mẫu, từ đó tạo ra nhiều đối tượng cụ thể, mỗi cái có dữ liệu riêng. Phương án đầu đảo ngược vai trò hai khái niệm."
+      },
+      {
+        "id": "q-py-011-2",
+        "prompt": "Dự đoán kết quả:\nclass ConMeo:\n    pass\n\na = ConMeo()\nb = ConMeo()\nprint(a is b)",
+        "question": "Dự đoán kết quả:\nclass ConMeo:\n    pass\n\na = ConMeo()\nb = ConMeo()\nprint(a is b)",
+        "options": [
+          "False",
+          "True",
+          "None",
+          "Lỗi vì class rỗng"
+        ],
+        "correct_index": 0,
+        "explanation": "Mỗi lần gọi ConMeo() tạo một đối tượng mới, nên a và b là hai đối tượng khác nhau. pass hợp lệ cho class chưa có nội dung."
+      },
+      {
+        "id": "q-py-011-3",
+        "prompt": "Đoạn sau báo lỗi TypeError khi gọi `m.keu()`. Lỗi nằm ở đâu?\nclass ConMeo:\n    def keu():\n        print(\"Meo!\")\n\nm = ConMeo()\nm.keu()",
+        "question": "Đoạn sau báo lỗi TypeError khi gọi `m.keu()`. Lỗi nằm ở đâu?\nclass ConMeo:\n    def keu():\n        print(\"Meo!\")\n\nm = ConMeo()\nm.keu()",
+        "options": [
+          "Phải gọi ConMeo.keu thay vì m.keu",
+          "Phương thức thiếu tham số đầu tiên self: def keu(self):",
+          "Thiếu __init__ nên không tạo được đối tượng",
+          "print không được dùng trong class"
+        ],
+        "correct_index": 1,
+        "explanation": "Khi gọi m.keu(), Python tự truyền m vào làm đối số đầu, nên phương thức phải khai báo self. Class không có __init__ vẫn tạo đối tượng được bình thường."
+      },
+      {
+        "id": "q-py-011-4",
+        "prompt": "Dự đoán kết quả:\nclass SinhVien:\n    def __init__(self, ten, diem):\n        self.ten = ten\n        self.diem = diem\n\n    def dat(self):\n        return self.diem >= 5\n\nsv = SinhVien(\"Lan\", 4)\nprint(sv.ten, sv.dat())",
+        "question": "Dự đoán kết quả:\nclass SinhVien:\n    def __init__(self, ten, diem):\n        self.ten = ten\n        self.diem = diem\n\n    def dat(self):\n        return self.diem >= 5\n\nsv = SinhVien(\"Lan\", 4)\nprint(sv.ten, sv.dat())",
+        "options": [
+          "Lan True",
+          "ten False",
+          "Lan 4",
+          "Lan False"
+        ],
+        "correct_index": 3,
+        "explanation": "__init__ gán self.ten = 'Lan' và self.diem = 4; dat() trả về 4 >= 5 là False. 'Lan 4' sai vì in kết quả của phương thức chứ không phải điểm."
+      },
+      {
+        "id": "q-py-011-5",
+        "prompt": "Dự đoán kết quả:\nclass BoDem:\n    def __init__(self):\n        self.gia_tri = 0\n    def tang(self):\n        self.gia_tri += 1\n\na = BoDem()\nb = BoDem()\na.tang()\na.tang()\nb.tang()\nprint(a.gia_tri, b.gia_tri)",
+        "question": "Dự đoán kết quả:\nclass BoDem:\n    def __init__(self):\n        self.gia_tri = 0\n    def tang(self):\n        self.gia_tri += 1\n\na = BoDem()\nb = BoDem()\na.tang()\na.tang()\nb.tang()\nprint(a.gia_tri, b.gia_tri)",
+        "options": [
+          "3 3",
+          "2 1",
+          "1 1",
+          "2 2"
+        ],
+        "correct_index": 1,
+        "explanation": "Mỗi đối tượng có trạng thái riêng: a tăng 2 lần, b tăng 1 lần. '3 3' sai vì nghĩ hai đối tượng dùng chung gia_tri."
+      },
+      {
+        "id": "q-py-011-6",
+        "prompt": "Dự đoán kết quả:\nclass Diem:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n    def __str__(self):\n        return f\"({self.x}, {self.y})\"\n\nprint(Diem(1, 2))",
+        "question": "Dự đoán kết quả:\nclass Diem:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\n    def __str__(self):\n        return f\"({self.x}, {self.y})\"\n\nprint(Diem(1, 2))",
+        "options": [
+          "Diem(1, 2)",
+          "<__main__.Diem object at 0x...>",
+          "(1, 2)",
+          "x=1, y=2"
+        ],
+        "correct_index": 2,
+        "explanation": "print(obj) gọi __str__ nên in chuỗi '(1, 2)'. Dạng <__main__.Diem object at ...> chỉ xuất hiện khi class không định nghĩa __str__/__repr__."
+      },
+      {
+        "id": "q-py-011-7",
+        "prompt": "Dự đoán kết quả:\nclass HocSinh:\n    truong = \"THPT A\"\n\na = HocSinh()\nb = HocSinh()\na.truong = \"THPT B\"\nprint(a.truong, b.truong, HocSinh.truong)",
+        "question": "Dự đoán kết quả:\nclass HocSinh:\n    truong = \"THPT A\"\n\na = HocSinh()\nb = HocSinh()\na.truong = \"THPT B\"\nprint(a.truong, b.truong, HocSinh.truong)",
+        "options": [
+          "THPT B THPT B THPT B",
+          "THPT B THPT A THPT B",
+          "THPT A THPT A THPT A",
+          "THPT B THPT A THPT A"
+        ],
+        "correct_index": 3,
+        "explanation": "Gán a.truong tạo thuộc tính riêng của đối tượng a, che thuộc tính class chỉ với a; b và HocSinh.truong vẫn là 'THPT A'. Gán qua đối tượng không sửa thuộc tính của class."
+      },
+      {
+        "id": "q-py-011-8",
+        "prompt": "Muốn không cho tạo sản phẩm có giá âm, cách viết `__init__` nào đúng?",
+        "question": "Muốn không cho tạo sản phẩm có giá âm, cách viết `__init__` nào đúng?",
+        "options": [
+          "def __init__(self, gia):\n    if gia < 0:\n        raise ValueError(\"Giá không được âm\")\n    self.gia = gia",
+          "def __init__(self, gia):\n    self.gia = gia\n    if gia < 0:\n        print(\"Giá không được âm\")",
+          "def __init__(gia):\n    if gia < 0:\n        raise ValueError(\"Giá không được âm\")\n    self.gia = gia",
+          "def __init__(self, gia):\n    if gia < 0:\n        return None\n    self.gia = gia"
+        ],
+        "correct_index": 0,
+        "explanation": "Kiểm tra trước rồi raise ValueError sẽ ngăn đối tượng sai được tạo ra. Chỉ print cảnh báo thì đối tượng có giá âm vẫn được tạo; return None cũng vẫn tạo ra đối tượng (chỉ thiếu thuộc tính gia)."
+      }
+    ]
+  },
+  {
+    "id": "quiz-py-012",
+    "lesson_id": "lesson-py-012",
+    "title": "Tự kiểm tra: Đóng gói và cập nhật trạng thái",
+    "version": 2,
+    "questions": [
+      {
+        "id": "q-py-012-1",
+        "prompt": "Dự đoán kết quả:\nclass BoDem:\n    def __init__(self):\n        self.gia_tri = 0\n    def tang(self, buoc=1):\n        self.gia_tri += buoc\n\nd = BoDem()\nd.tang()\nd.tang(5)\nprint(d.gia_tri)",
+        "question": "Dự đoán kết quả:\nclass BoDem:\n    def __init__(self):\n        self.gia_tri = 0\n    def tang(self, buoc=1):\n        self.gia_tri += buoc\n\nd = BoDem()\nd.tang()\nd.tang(5)\nprint(d.gia_tri)",
+        "options": [
+          "5",
+          "1",
+          "6",
+          "0"
+        ],
+        "correct_index": 2,
+        "explanation": "Lần gọi đầu dùng buoc mặc định 1, lần sau cộng thêm 5, trạng thái thành 6. Đáp án 5 sai vì nghĩ lần gọi sau ghi đè thay vì cộng dồn."
+      },
+      {
+        "id": "q-py-012-2",
+        "prompt": "\"Bất biến\" (invariant) của một đối tượng là gì?",
+        "question": "\"Bất biến\" (invariant) của một đối tượng là gì?",
+        "options": [
+          "Thuộc tính không bao giờ được thay đổi giá trị",
+          "Điều kiện luôn phải đúng với đối tượng ở mọi thời điểm, ví dụ \"số dư không âm\"",
+          "Một thuộc tính của class dùng chung cho mọi đối tượng",
+          "Hằng số viết hoa trong chương trình"
+        ],
+        "correct_index": 1,
+        "explanation": "Bất biến là điều kiện đúng mọi lúc; giá trị vẫn có thể đổi (số dư tăng giảm) miễn điều kiện vẫn giữ. Đóng gói giúp bảo vệ bất biến đó."
+      },
+      {
+        "id": "q-py-012-3",
+        "prompt": "Với `self._so_du` (một dấu gạch dưới), phát biểu nào đúng?",
+        "question": "Với `self._so_du` (một dấu gạch dưới), phát biểu nào đúng?",
+        "options": [
+          "Python cấm hoàn toàn việc truy cập tk._so_du từ bên ngoài",
+          "Đó là từ khóa private giống Java",
+          "Dấu gạch dưới làm giá trị không thể thay đổi",
+          "Đó là quy ước \"chi tiết nội bộ, đừng dùng trực tiếp\"; Python vẫn cho truy cập"
+        ],
+        "correct_index": 3,
+        "explanation": "Python không có private thật sự; _ten chỉ là quy ước để báo cho người đọc code. Về kỹ thuật tk._so_du vẫn đọc và gán được."
+      },
+      {
+        "id": "q-py-012-4",
+        "prompt": "Dự đoán kết quả:\nclass TaiKhoan:\n    def __init__(self):\n        self._so_du = 100\n    def rut(self, x):\n        if x > self._so_du:\n            raise ValueError(\"Không đủ tiền\")\n        self._so_du -= x\n\ntk = TaiKhoan()\ntry:\n    tk.rut(150)\nexcept ValueError as e:\n    print(e, tk._so_du)",
+        "question": "Dự đoán kết quả:\nclass TaiKhoan:\n    def __init__(self):\n        self._so_du = 100\n    def rut(self, x):\n        if x > self._so_du:\n            raise ValueError(\"Không đủ tiền\")\n        self._so_du -= x\n\ntk = TaiKhoan()\ntry:\n    tk.rut(150)\nexcept ValueError as e:\n    print(e, tk._so_du)",
+        "options": [
+          "Không đủ tiền 100",
+          "Không đủ tiền -50",
+          "-50",
+          "Chương trình dừng với traceback ValueError"
+        ],
+        "correct_index": 0,
+        "explanation": "raise xảy ra trước dòng trừ tiền nên số dư vẫn 100, và lỗi được except bắt rồi in thông báo. Kiểm tra trước khi sửa giúp giữ bất biến \"số dư không âm\"."
+      },
+      {
+        "id": "q-py-012-5",
+        "prompt": "Class `TaiKhoan` có `so_du` được định nghĩa bằng `@property` nhưng KHÔNG có setter. Chạy `tk.so_du = 1000000` thì sao?",
+        "question": "Class `TaiKhoan` có `so_du` được định nghĩa bằng `@property` nhưng KHÔNG có setter. Chạy `tk.so_du = 1000000` thì sao?",
+        "options": [
+          "Số dư thành 1000000",
+          "Báo lỗi AttributeError vì thuộc tính chỉ đọc",
+          "Lệnh bị bỏ qua, không báo gì",
+          "Báo lỗi ValueError"
+        ],
+        "correct_index": 1,
+        "explanation": "@property không có setter tạo thuộc tính chỉ đọc, gán vào sẽ gây AttributeError. ValueError chỉ xuất hiện khi chính code của ta raise nó."
+      },
+      {
+        "id": "q-py-012-6",
+        "prompt": "Dự đoán kết quả:\nclass SanPham:\n    def __init__(self, gia):\n        self.gia = gia\n    @property\n    def gia(self):\n        return self._gia\n    @gia.setter\n    def gia(self, moi):\n        if moi < 0:\n            raise ValueError(\"Giá âm\")\n        self._gia = moi\n\nsp = SanPham(5000)\ntry:\n    sp.gia = -1\nexcept ValueError:\n    pass\nprint(sp.gia)",
+        "question": "Dự đoán kết quả:\nclass SanPham:\n    def __init__(self, gia):\n        self.gia = gia\n    @property\n    def gia(self):\n        return self._gia\n    @gia.setter\n    def gia(self, moi):\n        if moi < 0:\n            raise ValueError(\"Giá âm\")\n        self._gia = moi\n\nsp = SanPham(5000)\ntry:\n    sp.gia = -1\nexcept ValueError:\n    pass\nprint(sp.gia)",
+        "options": [
+          "-1",
+          "None",
+          "5000",
+          "Lỗi AttributeError"
+        ],
+        "correct_index": 2,
+        "explanation": "Gán sp.gia = -1 đi qua setter, setter raise ValueError trước khi sửa _gia nên giá vẫn là 5000. Setter chặn giá trị sai chứ không gán rồi mới báo."
+      },
+      {
+        "id": "q-py-012-7",
+        "prompt": "Dự đoán kết quả:\nclass MatHang:\n    def __init__(self):\n        self.sl = 0\n\nkho = {}\nfor ma in [\"A\", \"B\", \"A\"]:\n    if ma not in kho:\n        kho[ma] = MatHang()\n    kho[ma].sl += 1\nprint(len(kho), kho[\"A\"].sl)",
+        "question": "Dự đoán kết quả:\nclass MatHang:\n    def __init__(self):\n        self.sl = 0\n\nkho = {}\nfor ma in [\"A\", \"B\", \"A\"]:\n    if ma not in kho:\n        kho[ma] = MatHang()\n    kho[ma].sl += 1\nprint(len(kho), kho[\"A\"].sl)",
+        "options": [
+          "3 1",
+          "2 1",
+          "3 2",
+          "2 2"
+        ],
+        "correct_index": 3,
+        "explanation": "Mã 'A' chỉ được tạo đối tượng một lần, lần gặp thứ hai dùng lại đối tượng cũ nên kho có 2 mặt hàng và A có sl = 2. Kiểm tra `not in` tránh tạo đối tượng mới ghi đè cái cũ."
+      },
+      {
+        "id": "q-py-012-8",
+        "prompt": "Đọc lệnh `\"CONG 10\"` từ stdin. Đoạn nào điều phối đúng tới phương thức `bd.cong`?",
+        "question": "Đọc lệnh `\"CONG 10\"` từ stdin. Đoạn nào điều phối đúng tới phương thức `bd.cong`?",
+        "options": [
+          "phan = input().split()\nif phan[0] == \"CONG\":\n    bd.cong(int(phan[1]))",
+          "phan = input().split()\nif phan[1] == \"CONG\":\n    bd.cong(int(phan[0]))",
+          "phan = input()\nif phan == \"CONG\":\n    bd.cong(phan[1])",
+          "phan = input().split()\nif phan[0] == \"CONG\":\n    bd.cong(phan[1])"
+        ],
+        "correct_index": 0,
+        "explanation": "split() cho ['CONG', '10']: từ đầu là tên lệnh, tham số '10' là chuỗi nên phải int() trước khi cộng. Phương án cuối quên int nên sẽ gặp TypeError khi cộng chuỗi vào số."
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "name": "Người học",
+  "department": "Lập trình Python cùng VivaCode",
+  "level": 1,
+  "xp": 0,
+  "study_hours": 0,
+  "documents_read": 0,
+  "streak_days": 0,
+  "completed_topics": [],
+  "completed_lessons": [],
+  "completed_exercises": [],
+  "skills": [
+    {
+      "name": "Nhập môn Python",
+      "progress": 0
+    },
+    {
+      "name": "Nhập xuất và điều khiển",
+      "progress": 0
+    },
+    {
+      "name": "Hàm và module",
+      "progress": 0
+    },
+    {
+      "name": "Cấu trúc dữ liệu",
+      "progress": 0
+    },
+    {
+      "name": "Dữ liệu văn bản và ngoại lệ",
+      "progress": 0
+    },
+    {
+      "name": "Lập trình hướng đối tượng",
+      "progress": 0
+    }
+  ],
+  "weaknesses": []
+}

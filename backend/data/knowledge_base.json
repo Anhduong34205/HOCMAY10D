@@ -1,0 +1,1104 @@
+[
+  {
+    "id": "kb-001",
+    "title": "input và kiểu chuỗi",
+    "content": "input() đọc một dòng, bỏ dấu xuống dòng kết thúc và trả str. Nếu cần số nguyên, dùng int trên kết quả. Không truyền lời nhắc vào input khi hệ thống chấm yêu cầu stdout chỉ chứa kết quả.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "input"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#input",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-002",
+    "title": "Ép kiểu sang số nguyên",
+    "content": "int('42') tạo số nguyên 42; int('abc') gây ValueError. Đổi kiểu trước khi cộng nếu dữ liệu đến từ input. Phép '4' + '2' nối chuỗi thành '42', khác 4 + 2 bằng 6.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "int",
+      "ValueError"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#int",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-003",
+    "title": "Chia nguyên và chia thực",
+    "content": "Toán tử / tạo kết quả chia thực; // là chia lấy phần nguyên theo hướng âm vô cùng. Với hai số không âm, // hữu ích khi biết kết quả cần là số nguyên. Hãy xét kỹ quy ước làm tròn nếu dữ liệu có số âm.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "int",
+      "float",
+      "//",
+      "/"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-004",
+    "title": "Phần dư và chẵn lẻ",
+    "content": "N chia hết cho 2 khi N % 2 == 0, kể cả N âm hoặc bằng 0. Dùng == để so sánh, không dùng = trong điều kiện. Kết quả phần dư có liên quan tới dấu của số chia trong Python.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "modulo",
+      "%",
+      "if"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-005",
+    "title": "Đầu ra không thêm nhãn",
+    "content": "Bài chấm tự động so sánh đầu ra với định dạng đã công bố. Nếu đề yêu cầu một số, chỉ in số đó, không thêm 'Kết quả:'. print(a, b) mặc định đặt một dấu cách ở giữa và một dấu xuống dòng ở cuối.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "stdout",
+      "print",
+      "input"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#print",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-006",
+    "title": "Chỉ số chuỗi",
+    "content": "Chuỗi có chỉ số bắt đầu từ 0; chỉ số -1 chỉ ký tự cuối khi chuỗi không rỗng. Truy cập ngoài phạm vi gây IndexError. Với dữ liệu có thể rỗng, kiểm tra độ dài trước khi đọc một ký tự cụ thể.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "str",
+      "index",
+      "IndexError"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/introduction.html#strings",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-007",
+    "title": "Cận phép cắt",
+    "content": "s[start:stop:step] lấy start nhưng không lấy stop. Bỏ cận cho phép dùng giá trị mặc định phù hợp với bước. Bước không được bằng 0; bước âm cho phép đi theo chiều ngược. Phép cắt trả một chuỗi mới.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "slicing",
+      "start",
+      "stop",
+      "step"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#common-sequence-operations",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-008",
+    "title": "Chuỗi bất biến",
+    "content": "Không thể thay ký tự bằng phép gán s[0] = 'A'. Hãy tạo chuỗi mới rồi gán lại tên nếu cần. lower, upper và replace trả kết quả mới, nên gọi chúng mà bỏ kết quả sẽ không làm biến ban đầu thay đổi.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "str",
+      "immutable",
+      "lower"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-009",
+    "title": "Khoảng trắng và strip",
+    "content": "strip() bỏ các ký tự khoảng trắng ở hai đầu chuỗi theo mặc định. Đây không phải thao tác bắt buộc sau input. Nếu đề yêu cầu giữ nguyên dấu cách hoặc đếm ký tự, strip có thể làm mất dữ liệu và khiến kết quả sai.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "strip",
+      "space",
+      "input"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.strip",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-010",
+    "title": "Kiểm tra thành viên chuỗi",
+    "content": "Toán tử in kiểm tra một chuỗi có là chuỗi con của chuỗi khác hay không. Khi xét từng ký tự thuộc một nhóm, có thể duyệt rồi dùng in với nhóm ký tự. Chuẩn hóa lower chỉ khi bài yêu cầu không phân biệt hoa thường.",
+    "category": "Nhập môn Python",
+    "chapter_id": "ch-01",
+    "tags": [
+      "in",
+      "lower",
+      "vowel"
+    ],
+    "source_url": "https://docs.python.org/3/reference/expressions.html#membership-test-operations",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-011",
+    "title": "Thứ tự nhánh if elif",
+    "content": "Trong chuỗi if/elif/else, chỉ nhánh đầu tiên có điều kiện đúng được thực hiện. Khi xét nhiều ngưỡng giảm dần, kiểm tra ngưỡng cao trước. Điều kiện bao gồm hay không bao gồm ranh giới phải đúng như đề.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "if",
+      "elif",
+      "else",
+      "threshold"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#if-statements",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-012",
+    "title": "Cận dừng của range",
+    "content": "range(start, stop) không chứa stop. Muốn đi qua một giá trị cuối đã biết, xác định cận dừng sau giá trị đó theo hướng bước nhảy. Dãy có thể rỗng; khi ấy thân for không chạy và biến tích lũy giữ giá trị khởi tạo.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "range",
+      "for",
+      "off-by-one"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#ranges",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-013",
+    "title": "Tổng và tích lũy",
+    "content": "Biến cộng dồn thường bắt đầu từ 0, biến nhân dồn thường bắt đầu từ 1. Khởi tạo trước vòng lặp, cập nhật trong vòng lặp và in sau khi hoàn tất. Khởi tạo lại trong từng lượt chỉ giữ kết quả của lượt cuối.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "accumulator",
+      "sum",
+      "product"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-014",
+    "title": "Điều kiện dừng của while",
+    "content": "while kiểm tra điều kiện trước mỗi lượt. Xác định một đại lượng thay đổi theo hướng tiến tới điểm dừng, rồi kiểm tra mọi nhánh đều cập nhật nó khi cần. Khi chương trình chạy mãi, xem lại biến điều khiển và các nhánh continue.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "while",
+      "infinite",
+      "loop"
+    ],
+    "source_url": "https://docs.python.org/3/reference/compound_stmts.html#the-while-statement",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-015",
+    "title": "break và continue",
+    "content": "break thoát vòng lặp gần nhất, còn continue chuyển sang lượt tiếp theo của vòng lặp đó. Trong while, continue có thể bỏ qua câu cập nhật nằm cuối thân. Đặt câu cập nhật ở vị trí bảo đảm chương trình vẫn tiến triển.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "break",
+      "continue",
+      "loop"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#break-and-continue-statements",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-016",
+    "title": "Vòng lặp lồng nhau",
+    "content": "Một lượt vòng ngoài có thể chạy nhiều lượt vòng trong. Nếu cả hai độc lập chạy N lần, số bước xấp xỉ N². Trước khi tối ưu, kiểm tra cận, biến chỉ số và nơi khởi tạo dữ liệu của từng lượt ngoài.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "nested",
+      "for",
+      "complexity"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-017",
+    "title": "Số nguyên tố và số chính phương",
+    "content": "Số nguyên tố phải lớn hơn 1. Nếu có một ước lớn hơn căn bậc hai, sẽ có ước tương ứng nhỏ hơn căn đó. Khi thử ước đến căn, phải lấy cả trường hợp bằng căn để phát hiện số chính phương.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "prime",
+      "isqrt",
+      "square"
+    ],
+    "source_url": "https://docs.python.org/3/library/math.html#math.isqrt",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-018",
+    "title": "Ca biên trong bài toán",
+    "content": "Ca biên gồm đầu vào nhỏ nhất, rỗng, 0, âm hoặc đúng tại ngưỡng. Chọn ca theo định nghĩa bài thay vì chỉ thay vài số ngẫu nhiên. Ghi kết quả mong đợi bằng tay trước khi chạy để có tiêu chuẩn đối chiếu độc lập.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "edge",
+      "case",
+      "testing",
+      "empty",
+      "zero"
+    ],
+    "source_url": "https://docs.python.org/3/library/unittest.html#basic-example",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-019",
+    "title": "Thụt lề nhất quán",
+    "content": "Python dùng thụt lề để nhận biết khối lệnh. Sau if, for, while, def hoặc class có dấu hai chấm và thân thụt vào. Tránh trộn tab với dấu cách; các dòng cùng khối cần cùng mức thụt. Đọc vị trí báo lỗi rồi xem cả dòng trước.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "IndentationError",
+      "SyntaxError",
+      "indent"
+    ],
+    "source_url": "https://docs.python.org/3/reference/lexical_analysis.html#indentation",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-020",
+    "title": "Lỗi lệch một đơn vị",
+    "content": "Sai một đơn vị thường xảy ra do nhầm cận được lấy với cận bị loại. Với một vòng lặp, liệt kê giá trị đầu, giá trị cuối và số lượt dự kiến. Thử dữ liệu có một phần tử để phát hiện nhanh việc bỏ mất đầu hoặc cuối.",
+    "category": "Nhập xuất và điều khiển",
+    "chapter_id": "ch-02",
+    "tags": [
+      "off-by-one",
+      "range",
+      "index"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#ranges",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-021",
+    "title": "return khác print",
+    "content": "return gửi giá trị về nơi gọi và kết thúc lần chạy hàm. print chỉ tạo đầu ra; giá trị trả về của print là None. Nếu ngoài hàm cần dùng kết quả để tính tiếp, hãy return thay vì chỉ in bên trong.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "function",
+      "return",
+      "print",
+      "None"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-022",
+    "title": "Phạm vi biến cục bộ",
+    "content": "Biến gán trong hàm thường là biến cục bộ. Một tên chỉ tồn tại trong một lần gọi hàm không tự xuất hiện bên ngoài. Truyền giá trị bằng tham số và return kết quả giúp tránh phụ thuộc vào biến toàn cục khó kiểm tra.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "scope",
+      "local",
+      "NameError"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-023",
+    "title": "Tham số và đối số",
+    "content": "Tham số xuất hiện trong phần định nghĩa hàm; đối số là giá trị truyền vào khi gọi. Số lượng và thứ tự cần phù hợp, trừ khi dùng đối số theo tên hay giá trị mặc định. Thông báo TypeError thường chỉ ra một đối số thiếu hoặc thừa.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "parameter",
+      "argument",
+      "def"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-024",
+    "title": "Giá trị mặc định thay đổi được",
+    "content": "Giá trị mặc định của tham số được tính khi định nghĩa hàm. Dùng list rỗng làm mặc định có thể khiến nhiều lần gọi cùng dùng một list. Một cách thường dùng là mặc định None, rồi tạo list mới bên trong khi cần.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "mutable",
+      "default",
+      "list",
+      "function"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/controlflow.html#default-argument-values",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-025",
+    "title": "Import thư viện chuẩn",
+    "content": "import math đưa tên module vào phạm vi; from math import gcd đưa trực tiếp tên gcd vào phạm vi. Dùng tên nhất quán với cách import. Tránh đặt tệp riêng trùng tên module chuẩn, vì việc tìm module có thể chọn tệp không mong muốn.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "import",
+      "math",
+      "module"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/modules.html",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-026",
+    "title": "Đệ quy và trường hợp cơ sở",
+    "content": "Hàm đệ quy gọi lại chính nó trên bài toán nhỏ hơn. Cần trường hợp cơ sở trả kết quả trực tiếp và lời gọi tiến gần cơ sở đó. Đệ quy quá sâu có thể báo RecursionError; nhiều bài tính dãy có thể viết bằng vòng lặp.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "recursion",
+      "base",
+      "case"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#RecursionError",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-027",
+    "title": "Tránh tính lại kết quả",
+    "content": "Một công thức đệ quy có thể gọi lại cùng một bài toán con nhiều lần. Lưu kết quả đã tính hoặc cập nhật theo thứ tự bằng vòng lặp làm giảm công việc lặp lại. Cần cân nhắc cả thời gian lẫn bộ nhớ khi chọn phương án.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "memoization",
+      "Fibonacci",
+      "complexity"
+    ],
+    "source_url": "https://docs.python.org/3/library/functools.html#functools.cache",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-028",
+    "title": "Tìm kiếm nhị phân",
+    "content": "Tìm nhị phân dựa trên thứ tự của dữ liệu để bỏ một nửa khoảng sau mỗi lượt. Mỗi nhánh phải làm khoảng nhỏ lại. Với yêu cầu vị trí đầu tiên, tìm thấy một phần tử chưa đủ để dừng vì bên trái có thể còn giá trị bằng nó.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "binary",
+      "search",
+      "sorted",
+      "lower_bound"
+    ],
+    "source_url": "https://docs.python.org/3/library/bisect.html#bisect.bisect_left",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-029",
+    "title": "Sắp xếp tại chỗ và tạo bản mới",
+    "content": "list.sort() sửa list tại chỗ và trả None; sorted(data) tạo list mới đã sắp xếp. Gán values = values.sort() sẽ khiến values thành None. Chọn cách dùng theo việc có cần giữ dữ liệu gốc hay không.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "sort",
+      "sorted",
+      "None"
+    ],
+    "source_url": "https://docs.python.org/3/howto/sorting.html#sorting-basics",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-030",
+    "title": "Khóa sắp xếp nhiều tiêu chí",
+    "content": "key nhận hàm lấy giá trị so sánh. Tuple được so sánh lần lượt từng thành phần, nên có thể dùng một cặp khóa để biểu diễn ưu tiên chính và phụ. Với số giảm dần nhưng tên tăng dần, có thể đổi dấu thành phần số.",
+    "category": "Hàm và module",
+    "chapter_id": "ch-03",
+    "tags": [
+      "sort",
+      "key",
+      "lambda",
+      "tuple",
+      "tie"
+    ],
+    "source_url": "https://docs.python.org/3/howto/sorting.html#key-functions",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-031",
+    "title": "List và chỉ số cuối",
+    "content": "List có N phần tử dùng các chỉ số không âm từ 0 đến N-1. len trả số phần tử, không trả chỉ số cuối. Nếu N bằng 0, không có phần tử đầu hoặc cuối; xử lý trường hợp rỗng trước phép truy cập.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "list",
+      "IndexError",
+      "len"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-032",
+    "title": "Bản sao nông và tham chiếu",
+    "content": "b = a không sao chép đối tượng list; thay đổi qua một tên có thể nhìn thấy qua tên còn lại. a.copy() tạo bản sao nông. Với list lồng nhau, các phần tử con vẫn có thể được chia sẻ nên cần hiểu độ sâu sao chép.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "copy",
+      "reference",
+      "list",
+      "alias"
+    ],
+    "source_url": "https://docs.python.org/3/library/copy.html",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-033",
+    "title": "Tuple bất biến",
+    "content": "Tuple giữ thứ tự và không cho phép gán lại một phần tử trực tiếp. Có thể mở gói tuple thành nhiều biến khi số lượng tương ứng. Một tuple có thể chứa đối tượng thay đổi được; tính bất biến của tuple không làm các đối tượng con bất biến.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "tuple",
+      "immutable",
+      "unpacking"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#tuples-and-sequences",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-034",
+    "title": "Set và loại trùng",
+    "content": "Set chứa các phần tử duy nhất và không có thứ tự chỉ số như list. Nó phù hợp để kiểm tra đã gặp một giá trị. Nếu kết quả cần giữ thứ tự đầu vào, dùng thêm list kết quả thay vì in trực tiếp set.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "set",
+      "duplicate",
+      "order"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#sets",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-035",
+    "title": "Dictionary và khóa thiếu",
+    "content": "Truy cập d[key] với khóa chưa có gây KeyError. d.get(key, default) trả giá trị mặc định và không tự thêm khóa. Để cập nhật một bộ đếm, đọc giá trị cũ với mặc định rồi gán lại giá trị tăng lên.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "dict",
+      "KeyError",
+      "get"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#dict.get",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-036",
+    "title": "items khi duyệt dictionary",
+    "content": "Duyệt trực tiếp dictionary cho ra khóa. d.items() cho các cặp khóa và giá trị, thuận tiện mở gói thành hai biến. Tránh thay đổi kích thước dictionary trong lúc đang duyệt chính nó; có thể tạo danh sách khóa riêng nếu cần sửa.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "dict",
+      "items",
+      "key",
+      "value"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/datastructures.html#looping-techniques",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-037",
+    "title": "Tần suất theo dữ liệu chuẩn hóa",
+    "content": "Trước khi đếm, quyết định khóa đại diện có phân biệt hoa thường hay dấu câu không theo đề. Chuẩn hóa sai làm gộp dữ liệu cần tách, còn quên chuẩn hóa làm tách dữ liệu cần gộp. Dictionary và collections.Counter là hai lựa chọn cho bộ đếm.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "frequency",
+      "lowercase",
+      "Counter"
+    ],
+    "source_url": "https://docs.python.org/3/library/collections.html#collections.Counter",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-038",
+    "title": "Danh sách toàn số âm",
+    "content": "Khi tìm giá trị lớn nhất của list không rỗng, khởi tạo từ phần tử đầu giúp tránh giả định dữ liệu có số dương. Đặt ban đầu bằng 0 sẽ trả sai nếu mọi phần tử đều âm. Nếu list có thể rỗng, cần chính sách riêng do đề quy định.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "max",
+      "negative",
+      "initial"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#max",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-039",
+    "title": "Tách từ theo khoảng trắng",
+    "content": "str.split() không truyền đối số gom các đoạn khoảng trắng liên tiếp làm ranh giới và bỏ đoạn rỗng ở hai đầu. Nó khác split(' ') khi có nhiều dấu cách hoặc tab. Chọn đúng định nghĩa từ đã công bố trong bài.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "split",
+      "whitespace",
+      "word"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.split",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-040",
+    "title": "Gom chuỗi bằng join",
+    "content": "separator.join(parts) nối các chuỗi với dấu phân cách giữa chúng. Các phần tử cần là str; nếu là số, đổi bằng str trước. Với danh sách rỗng, join trả chuỗi rỗng, hữu ích khi đề yêu cầu đầu ra rỗng cho dữ liệu rỗng.",
+    "category": "Cấu trúc dữ liệu",
+    "chapter_id": "ch-04",
+    "tags": [
+      "join",
+      "str",
+      "output"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#str.join",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-041",
+    "title": "stdin và số dòng",
+    "content": "input đọc một dòng; gọi khi đã hết dữ liệu có thể gây EOFError. Khi đề cung cấp số dòng N, đọc đúng N dòng. Dòng rỗng khác với hết luồng: input có thể trả chuỗi rỗng cho một dòng chỉ có ký tự xuống dòng.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "stdin",
+      "multiline",
+      "input",
+      "EOFError"
+    ],
+    "source_url": "https://docs.python.org/3/library/functions.html#input",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-042",
+    "title": "Độ dài văn bản",
+    "content": "len của str đếm các mã ký tự Python trong chuỗi, không phải số byte UTF-8. Nếu nối các dòng bằng dấu xuống dòng, độ dài khác tổng len từng dòng. Phải theo quy định của đề về việc có tính ký tự xuống dòng hay không.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "len",
+      "newline",
+      "Unicode",
+      "string"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-043",
+    "title": "ValueError và lỗi chuyển kiểu",
+    "content": "ValueError cho biết kiểu đối số có thể đúng nhưng giá trị không phù hợp, chẳng hạn int('abc'). Bắt lỗi quanh thao tác chuyển đổi và trả thông báo đã công bố. Đừng che mọi lỗi bằng except quá rộng vì khó phân biệt lỗi dữ liệu với lỗi lập trình.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "ValueError",
+      "int",
+      "float",
+      "except"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#ValueError",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-044",
+    "title": "Chia cho không",
+    "content": "Phép chia có mẫu số 0 gây ZeroDivisionError với các kiểu số thông dụng. Có thể kiểm tra mẫu số trước hoặc bắt đúng ngoại lệ. Nếu cả dữ liệu không hợp lệ và mẫu số 0 đều có thể xảy ra, thứ tự ưu tiên lỗi cần theo đề.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "ZeroDivisionError",
+      "division",
+      "zero"
+    ],
+    "source_url": "https://docs.python.org/3/library/exceptions.html#ZeroDivisionError",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-045",
+    "title": "Định dạng số thập phân",
+    "content": "f-string với định dạng .2f in đúng hai chữ số sau dấu chấm. Định dạng là bước hiển thị, không nên làm tròn dữ liệu trước các phép so ngưỡng nếu đề không yêu cầu. Số thực nhị phân có thể không biểu diễn chính xác mọi phân số thập phân.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "f-string",
+      "precision",
+      "format",
+      "float"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-046",
+    "title": "Đọc JSON an toàn bằng parser",
+    "content": "json.loads phân tích chuỗi JSON thành đối tượng Python và không đánh giá nó như mã Python. Array thành list, object thành dict, true thành True và null thành None. Dữ liệu JSON hợp lệ không đồng nghĩa mọi trường đều đúng cấu trúc ứng dụng cần.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "json",
+      "loads",
+      "eval"
+    ],
+    "source_url": "https://docs.python.org/3/library/json.html#json.loads",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-047",
+    "title": "JSON và tên trường",
+    "content": "Sau khi loads, đọc đúng khóa đã công bố như record['score']; tên trường phân biệt hoa thường. Cần biết lớp ngoài cùng là list hay dict trước khi duyệt. Nếu dữ liệu không được đảm bảo, kiểm tra cấu trúc thay vì giả định mọi khóa đều tồn tại.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "json",
+      "dict",
+      "schema",
+      "KeyError"
+    ],
+    "source_url": "https://docs.python.org/3/library/json.html",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-048",
+    "title": "CSV có dấu phẩy trong ô",
+    "content": "CSV có thể đặt một ô trong ngoặc kép khi ô chứa dấu phẩy; dấu ngoặc kép bên trong được thoát theo quy tắc CSV. csv.reader và DictReader hiểu các quy tắc này. split(',') thủ công có thể tách sai số cột.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "csv",
+      "quote",
+      "DictReader"
+    ],
+    "source_url": "https://docs.python.org/3/library/csv.html#csv.reader",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-049",
+    "title": "Chuyển số trong CSV",
+    "content": "DictReader mặc định trả giá trị ô là chuỗi. Đổi quantity và price sang kiểu số phù hợp trước khi nhân. Một bảng chỉ có tiêu đề không có bản ghi là trường hợp hợp lệ nếu đề cho phép; biến tổng khởi tạo 0 sẽ xử lý tự nhiên.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "csv",
+      "int",
+      "quantity",
+      "price"
+    ],
+    "source_url": "https://docs.python.org/3/library/csv.html#csv.DictReader",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-050",
+    "title": "with open và encoding",
+    "content": "Khi làm việc với tệp thật, with open(path, encoding='utf-8') giúp tệp được đóng khi thoát khối. Chế độ w ghi đè tệp cũ, a ghi thêm. Lab VivaCode nhận dữ liệu qua stdin nên bài không yêu cầu tệp phụ nếu đề không nói rõ.",
+    "category": "Dữ liệu văn bản và ngoại lệ",
+    "chapter_id": "ch-05",
+    "tags": [
+      "file",
+      "open",
+      "utf-8",
+      "context",
+      "manager"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-051",
+    "title": "Class và đối tượng",
+    "content": "Class xác định hành vi và cấu trúc của một loại đối tượng. Mỗi instance có thể giữ dữ liệu riêng. Tổ chức tốt giúp tách thao tác nghiệp vụ khỏi nhập xuất; có class chưa tự động bảo đảm thiết kế hay hoặc kết quả đúng.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "class",
+      "object",
+      "instance"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#class-objects",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-052",
+    "title": "Khởi tạo __init__",
+    "content": "__init__ được gọi khi một instance mới đã được tạo để thiết lập trạng thái ban đầu. Gán self.attribute lưu dữ liệu trên instance. Không trả một kết quả tùy ý từ __init__; nếu cần giá trị tính toán, đặt trong một phương thức khác.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "__init__",
+      "constructor",
+      "self"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#class-objects",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-053",
+    "title": "self và phương thức",
+    "content": "Trong phương thức instance, tham số đầu thường đặt tên self và nhận đối tượng hiện tại. Khi gọi obj.method(x), Python truyền obj vào tham số đó. Dùng self để truy cập thuộc tính và gọi các phương thức của cùng đối tượng.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "self",
+      "method",
+      "instance"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#method-objects",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-054",
+    "title": "Thuộc tính instance và class",
+    "content": "Thuộc tính ở cấp class được chia sẻ qua cơ chế tra cứu class. Một list đặt ở cấp class có thể bị dùng chung ngoài ý muốn giữa nhiều instance. Dữ liệu riêng thay đổi theo từng đối tượng thường nên tạo trong __init__.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "class",
+      "attribute",
+      "mutable",
+      "shared"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#class-and-instance-variables",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-055",
+    "title": "Đóng gói hành vi",
+    "content": "Đưa cập nhật trạng thái qua phương thức giúp tập trung các kiểm tra nghiệp vụ ở một nơi. Ví dụ kiểm tra đủ số dư trước khi giảm. Dấu gạch dưới trong tên là quy ước về sử dụng nội bộ, không phải rào cản bảo mật tuyệt đối trong Python.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "encapsulation",
+      "method",
+      "invariant"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#private-variables",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-056",
+    "title": "Tiền điều kiện của thao tác",
+    "content": "Kiểm tra các điều kiện cần trước khi thay đổi trạng thái giúp lệnh thất bại giữ nguyên dữ liệu. Tránh cập nhật một phần rồi mới phát hiện lỗi. Trong mô phỏng, kiểm tra kết quả và trạng thái ở lệnh kế tiếp để phát hiện cập nhật sai.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "precondition",
+      "state",
+      "update",
+      "rollback"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#instance-objects",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-057",
+    "title": "Phân biệt không có và bằng không",
+    "content": "Giá trị 0 có bool là False, nhưng một mục có giá trị 0 vẫn tồn tại trong dict. Nếu sự tồn tại là điều quan trọng, dùng key in mapping. Đừng suy ra tài khoản chưa tạo chỉ từ việc số dư hiện tại bằng 0.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "dict",
+      "membership",
+      "zero",
+      "bool"
+    ],
+    "source_url": "https://docs.python.org/3/library/stdtypes.html#mapping-types-dict",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-058",
+    "title": "Sắp xếp đối tượng",
+    "content": "Các đối tượng tự viết không nhất thiết so sánh trực tiếp được. Truyền key để lấy thuộc tính hoặc giá trị tính toán cần dùng. Nếu nhiều tiêu chí, tạo tuple khóa; giữ quy tắc phá hòa rõ ràng để đầu ra xác định.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "object",
+      "sorted",
+      "key",
+      "lambda"
+    ],
+    "source_url": "https://docs.python.org/3/howto/sorting.html#key-functions",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-059",
+    "title": "Kế thừa và super",
+    "content": "Class con có thể mở rộng hoặc ghi đè phương thức của class cha. super hỗ trợ gọi triển khai theo thứ tự giải quyết phương thức. Chỉ dùng kế thừa khi quan hệ loại con có ý nghĩa; kết hợp các đối tượng thường đơn giản hơn cho trách nhiệm độc lập.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "inheritance",
+      "super",
+      "override"
+    ],
+    "source_url": "https://docs.python.org/3/tutorial/classes.html#inheritance",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  },
+  {
+    "id": "kb-060",
+    "title": "Điểm test và đánh giá thiết kế",
+    "content": "Test I/O kiểm tra hành vi trên các đầu vào đã chọn; nó không tự chứng minh mọi đầu vào đều đúng hoặc chất lượng thiết kế OOP. Nếu yêu cầu cấu trúc class, cần luật kiểm tra xác định hoặc rubric đọc code riêng. LLM giải thích kết quả không quyết định điểm chính thức.",
+    "category": "Lập trình hướng đối tượng",
+    "chapter_id": "ch-06",
+    "tags": [
+      "judge",
+      "OOP",
+      "rubric",
+      "testing"
+    ],
+    "source_url": "https://docs.python.org/3/library/unittest.html",
+    "source_title": "Tài liệu Python chính thức",
+    "source_type": "official_documentation",
+    "author": "VivaCode",
+    "language": "vi",
+    "version": 1
+  }
+]
